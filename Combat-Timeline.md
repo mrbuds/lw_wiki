@@ -1,0 +1,57 @@
+# Combat timeline
+
+## Cooldowns
+
+- **Auto attacks** follow their own interval (1 s to 1.6 s for most heroes). Cooldown bonuses don't affect it. Only *attack speed* does.
+- **Tactics** cooldown = base ÷ (1 + cooldown bonus). With Super Sensing (+10%), a 10 s skill fires every **9.09 s**.
+- The first Tactics skill also waits for its cooldown: nobody opens with a Tactics at 0 s.
+- **Attack speed buffs** speed up auto attacks only.
+
+When several units act at the same instant, Schuyler goes first and Murphy last. Everyone else goes in slot order, attacker before defender.
+
+## Positions
+
+```
+        front:   1     2
+        back:  3    4    5
+```
+
+A normal auto attack hits the **closest living enemy**. When that enemy falls, the next closest is chosen. Slots 1 and 2 therefore take most of the damage, but many skills ignore this rule: see [Hero mechanics](Heroes.md).
+
+## Flight time
+
+- Projectiles take about 0.9 s to 1.4 s to land, depending on distance and projectile speed.
+- A few attacks, such as Tesla's Lightning Chain, are close to instant (0.2 s).
+- Team buffs also travel before they land.
+- A hit already in the air can be wasted if its target dies first.
+
+## Shields
+
+- Shields absorb damage before HP.
+- With several shields, the one closest to expiring is used first.
+
+## Control effects
+
+| Effect | Auto attacks | Tactics | Counterattacks |
+|---|---|---|---|
+| **Stun** (Schuyler) | Blocked | **Fails and goes back on cooldown** | Unknown |
+| **Auto-attack lock** (Williams) | Blocked | Works | Works |
+| **Disruption** (Schuyler) | Works | Works | Works |
+
+- Disruption cancels the next stat buff the target would receive.
+- Taunt (McGregor) redirects auto attacks, not Tactics.
+
+## Combat drone
+
+- The drone fires every 9 s.
+- Its shot also makes the targets take **25% more damage for 4 s**.
+- Chips with no cooldown of their own trigger with each drone shot.
+
+## Battle duration
+
+| Mode | Limit |
+|---|---|
+| Season monsters, rallies, Giant Sandworm | 180 s |
+| Code Boss | 90 s |
+| Crystal Boss | 30 s |
+| PvP | 90 s (**expected**: the longest PvP fight we saw lasted 68 s) |

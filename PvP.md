@@ -1,0 +1,44 @@
+# PvP and multi-squad battles
+
+The [damage formula](Damage-Formula.md) is the same as against monsters, with a few differences.
+
+## What changes in PvP
+
+- **Doesn't count:** every bonus "against monsters", including damage reduction from monsters.
+- **Attacking and defending use different bonuses.** Some Attack and Defense bonuses only work when you attack, others only when you defend. The same squad is not equally strong in both roles.
+- Rally bonuses only work in rallies.
+- [Morale](Morale-and-Troops.md) compares both sides, Overlord troops included.
+- The Overlord loses its ×1.75 bonus.
+
+## Rallies and chained battles
+
+- The winning squad **stays** and faces the next one with its surviving troops only.
+- Its HP, Attack and Defense from troops drop accordingly, and so does its morale.
+- Buffs, shields and cooldowns restart from zero each round.
+- If time runs out with both sides standing, the attacker leaves and the defender stays damaged. This was always the case against monsters, and is **expected** in PvP.
+
+A squad that loses can still be useful: every troop it kills weakens the winner for the next round.
+
+## Arena
+
+**Best of three (3v3)**
+- Your opponent can put their weakest squad against your strongest and win the other two duels.
+- Three balanced squads are often safer than one very strong squad and two weak ones.
+- Your defense should hold against any order of the opponent's squads.
+
+**Storm Arena**
+- Squads are chained, so the winner continues with its survivors.
+- Surviving troops matter as much as the win itself.
+
+In both formats, the game saves your formation but **not your gear**. Moving gear to another hero also changes your arena defense.
+
+## Common traps
+
+- **Displayed power is not battle strength.** Counters, reduction caps and morale aren't visible in it.
+- **Winning isn't the only measure.** Two winning teams can have very different [losses](Troop-Losses.md).
+- **Reduction caps at 75%.** If your team is already there, invest in HP or Attack.
+
+## Still unknown
+
+- A gap of 0.5 to 2% on hits in personal convoy battles.
+- About 5% on the defender's hits in Winter Storm building battles.

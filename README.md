@@ -1,0 +1,43 @@
+# Last War: Survival combat wiki
+
+How combat really works in Last War: Survival: the damage formula, morale, troop losses, hero mechanics, and what matters against each type of enemy.
+
+This is an unofficial, fan-made wiki. It is not affiliated with the game's publisher. The game is updated often, so numbers may change. Last review: December 2026.
+
+## Pages
+
+**Core mechanics**
+- [Damage formula](Damage-Formula.md)
+- [Morale and troop count](Morale-and-Troops.md)
+- [Troop losses](Troop-Losses.md)
+- [Combat timeline: cooldowns, targeting, flight time](Combat-Timeline.md)
+- [Troop types, counters and lineup bonus](Types-and-Lineup.md)
+
+**Units**
+- [Hero mechanics](Heroes.md)
+- [Overlord](Overlord.md)
+
+**Game modes**
+- [PvP and multi-squad battles](PvP.md)
+- [Season 5: resistance, coffee, Protectors, strongholds](Season-5.md)
+- [Giant Sandworm](Giant-Sandworm.md)
+- [Crystal Boss](Crystal-Boss.md)
+- [Code Boss](Code-Boss.md)
+
+## How sure are we?
+
+| Label | Meaning |
+|---|---|
+| **Confirmed** | Matches real battles, usually hit by hit |
+| **Expected** | Consistent with the game's own values, but not yet checked in a real battle |
+| **Unknown** | We don't have the answer |
+
+Anything without a label is confirmed.
+
+## Five things worth remembering
+
+1. Missing troops hurt twice: they lower your Attack and Defense, and they lower your morale.
+2. Morale can at most double your damage. Beyond a 2:1 ratio, more morale does nothing.
+3. All damage reductions of the same family add up, and stop at 75%. Stacking more is wasted.
+4. In season, reaching 100% of a monster's resistance is worth far more than any gear upgrade.
+5. Damage over time is not a percentage of the hit: Defense weighs much more heavily on it.
