@@ -2,6 +2,8 @@
 
 One formula covers every mode we checked: world monsters, season elites, Giant Sandworm, Crystal Boss and PvP.
 
+This page is the short version. See also the [complete formula reference](Formulas.md), the [skill coefficients](Skill-Scaling.md) and the [worked examples](Worked-Examples.md).
+
 ```
 hit = A² / (A + 2.5 × D)
       × skill coefficient

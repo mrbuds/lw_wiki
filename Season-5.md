@@ -16,7 +16,7 @@ Most season monsters require a certain resistance. What matters is **your resist
 | 85% | ×0.70 | ×1.5 |
 | 80% | ×0.60 | ×2 |
 | 75% | ×0.50 | ×2.5 |
-| 60% | ×0.20 | ×6 |
+| 60% | ×0.20 | ×6.25 |
 | 50% | ×0.01 | ×9 |
 
 - We checked 85 to 99% and 100% in real battles. Lower ratios are **expected**.

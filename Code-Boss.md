@@ -3,7 +3,8 @@
 ## The basics
 
 - The fight lasts **90 s**. The boss never kills the squad, so only damage counts.
-- Each Code favours one hero type, which gets a large damage bonus: **+50%**, added to other damage bonuses.
+- Each Code favours one hero type. The boss takes **+75%** damage from that type and **+25%** from the others.
+- With no other effect, that is 1.75 ÷ 1.25 = **1.40 times** more damage. The gap grows when the boss has reductions and shrinks when it has "increased damage taken" debuffs. See the [formula](Formulas.md#17-special-modes).
 
 | Code | Boss type | Favoured heroes |
 |---|---|---|

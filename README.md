@@ -8,6 +8,8 @@ This is an unofficial, fan-made wiki. It is not affiliated with the game's publi
 
 **Core mechanics**
 - [Damage formula](Damage-Formula.md)
+- [**Complete formula reference**](Formulas.md): Attack, Defense, HP, reductions, criticals, morale, Overlord, drone, shields, timing
+- [Worked examples](Worked-Examples.md): full calculations, and which bonus is worth more
 - [Morale and troop count](Morale-and-Troops.md)
 - [Troop losses](Troop-Losses.md)
 - [Combat timeline: cooldowns, targeting, flight time](Combat-Timeline.md)
@@ -15,6 +17,7 @@ This is an unofficial, fan-made wiki. It is not affiliated with the game's publi
 
 **Units**
 - [Hero mechanics](Heroes.md)
+- [Skill scaling](Skill-Scaling.md): coefficients per level for 15 heroes
 - [Overlord](Overlord.md)
 
 **Game modes**
