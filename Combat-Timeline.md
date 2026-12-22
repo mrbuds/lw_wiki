@@ -23,7 +23,8 @@ A normal auto attack hits the **closest living enemy**. When that enemy falls, t
 - Projectiles take about 0.9 s to 1.4 s to land, depending on distance and projectile speed.
 - A few attacks, such as Tesla's Lightning Chain, are close to instant (0.2 s).
 - Team buffs also travel before they land.
-- A hit already in the air can be wasted if its target dies first.
+- A hit already in the air is lost if its target dies first.
+- It is also lost if the **shooter** dies before impact. Damage over time already applied keeps ticking.
 
 ## Shields
 
