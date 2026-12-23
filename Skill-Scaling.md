@@ -38,10 +38,10 @@ These are the versions with a level 10+ exclusive weapon. Coefficients are multi
 | Morrison | 0.8118 | 0.0374 | 1.934 | 2.308 | 20 random | 46.2 |
 | DVA | 3.6297 | 0.1184 | 7.182 | 8.366 | all enemies | 41.8 |
 | Fiona | 3.6297 | 0.1184 | 7.182 | 8.366 | all enemies | 41.8 |
+| Stetmann | 3.6586 | 0.1100 | 6.959 | 8.059 | 5 random | 40.3 |
 | Tesla | 5.7202 | 0.1850 | 11.270 | 13.120 | 3, back row first | 39.4 |
 | Schuyler | 4.5892 | 0.1562 | 9.275 | 10.837 | 3, back row first | 32.5 |
 | Swift | 4.6354 | 0.1100 | 7.935 | 9.035 | 3 random | 27.1 |
-| Stetmann | 3.6586 | 0.1100 | 6.959 | 8.059 | 3 random | 24.2 |
 | Carlie | 1.1066 | 0.0242 | 1.833 | 2.075 | all enemies | 14.0 |
 
 "Total" assumes five living enemies and no critical hits.
@@ -51,6 +51,7 @@ These are the versions with a level 10+ exclusive weapon. Coefficients are multi
 - **Swift** adds one hit of 8.00 with the level 30 weapon, not included.
 - **DVA** opens the battle with 7.18 on two front-row enemies with the level 30 weapon, not included.
 - **Tesla** gets +1% per Inductive Current stack on the target with the level 30 weapon, up to 15%. Its extra stack per auto attack is not included.
+- **Stetmann** fires 5 shots, although the [game text](Game-Text-Errors.md) says 3.
 - **Morrison** also fires a shell worth 10% of the target's current HP.
 
 ### When enemies fall
@@ -62,13 +63,14 @@ Skills that hit *all* enemies lose damage as enemies fall. Skills with a fixed n
 | DVA, Fiona | 41.8 | 33.5 | 25.1 | 16.7 | 8.4 |
 | Kimberly, no stack | 54.0 | 54.0 | 54.0 | 54.0 | 54.0 |
 | Morrison | 46.2 | 46.2 | 46.2 | 46.2 | 46.2 |
+| Stetmann | 40.3 | 40.3 | 40.3 | 40.3 | 40.3 |
 
 ## Support effects
 
 | Hero | Effect | Formula | Level 40 |
 |---|---|---|---|
-| Murphy | Physical damage taken, front row (8 s) | 0.20 + 0.003 × level | 32% |
-| Williams | Team Defense (10 s), level 30 weapon | 0.35 + 0.005 × level | 55% |
+| Murphy | Physical damage taken, whole squad (8 s) | 0.20 + 0.003 × level | 32% |
+| Williams | Team Defense (10 s) | 0.35 + 0.005 × level | 55% |
 | Marshall | Team Attack (8 s) | 0.12 + 0.0015 × level | 18% |
 | Marshall | Own cooldown speed | 0.24 + 0.002 × level | 32% |
 | Marshall | Damage taken by your highest-Attack ally | 0.09 + 0.001 × level | 13% |

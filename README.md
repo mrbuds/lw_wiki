@@ -4,6 +4,12 @@ How combat really works in Last War: Survival: the damage formula, morale, troop
 
 This is an unofficial, fan-made wiki. It is not affiliated with the game's publisher. The game is updated often, so numbers may change. Last review: December 2026.
 
+## The game text is sometimes wrong
+
+> Stetmann's Tactics fires **5** shots, not 3. Murphy's Barrier protects the **whole squad**, not only the front row. Kimberly's auto attack isn't random at all.
+>
+> **[See everything the game gets wrong →](Game-Text-Errors.md)**
+
 ## Pages
 
 **Core mechanics**
@@ -17,6 +23,7 @@ This is an unofficial, fan-made wiki. It is not affiliated with the game's publi
 
 **Units**
 - [Hero mechanics](Heroes.md)
+- [**When the game text is wrong**](Game-Text-Errors.md): what the skills say, and what they really do
 - [Skill scaling](Skill-Scaling.md): coefficients per level for 15 heroes
 - [Overlord](Overlord.md)
 

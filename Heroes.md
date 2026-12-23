@@ -1,94 +1,312 @@
 # Hero mechanics
 
-This page lists behaviours the skill text doesn't make obvious. Percentages are for level 40 skills with a level 30 exclusive weapon. *Status names in italics are our translations and may differ from the English game.*
+How the skills of 15 heroes really behave in battle.
 
-Every hero here also has Super Sensing: +20% HP, Attack and Defense, and +10% cooldown speed.
+> **⚠ marks a skill whose in-game text is wrong.** This page gives the real behaviour. The full list is in [When the game text is wrong](Game-Text-Errors.md).
+
+Percentages are for 5-star heroes with level 40 skills and a level 30 exclusive weapon, unless noted. For other levels, see [Skill scaling](Skill-Scaling.md).
+
+**Contents:** [Rules for every hero](#rules-for-every-hero) · [Who aims at whom](#who-aims-at-whom) · [Status effects](#status-effects) · [Tank](#tank) · [Aircraft](#aircraft) · [Missile](#missile) · [Exclusive weapons](#exclusive-weapon-milestones)
+
+## Rules for every hero
+
+- **Super Sensing**: every hero here has +20% HP, Attack and Defense, and +10% cooldown speed.
+- **Tactics cooldown**: 10 s in the text, so 9.09 s with Super Sensing. Marshall is the exception: 12 s in the text, 8.45 s in practice.
+- **Damage is calculated on impact**, with the buffs and debuffs active at that moment. Only damage over time is locked when applied.
+- **The same buff doesn't add up with itself.** Casting it again restarts its duration. Only effects described as *stacks* accumulate.
+- **Stacks with a duration** each have their own timer. At the maximum, a new stack replaces the oldest one. Damage over time is the exception: at the maximum, new stacks are refused.
+- **"Highest Attack"** means Attack at the start of battle. Buffs and debuffs received in battle are ignored, and ties are broken at random.
+- **"Lowest HP"** means the lowest *percentage*, not the lowest amount.
+- Multi-shot skills keep all their shots when few enemies are left: several can hit the same target.
+
+## Who aims at whom
+
+| Hero | Auto attack | Tactics |
+|---|---|---|
+| Murphy | Closest enemy | Buffs only |
+| Williams | Closest enemy | Buffs, and debuffs on all enemies |
+| Marshall | Enemy directly opposite | Buffs only |
+| Kimberly | Closest enemy | 16 rockets or more, random enemies |
+| Stetmann | Closest enemy | 5 shots, random enemies |
+| DVA | Closest enemy | All enemies |
+| Carlie | Closest enemy | All enemies, then 1 in the back row |
+| Lucius | **Random front-row** enemy | Buffs only |
+| Schuyler | Closest enemy | 3 enemies, back row first |
+| Morrison | Closest enemy | 20 shots, front row favoured |
+| Tesla | Closest enemy | 3 enemies, back row first |
+| Swift | **Lowest HP percentage** | 3 random enemies |
+| McGregor | **Random front-row** enemy | Taunts 4 enemies, back row first |
+| Adam | **Random** enemy | Buffs only |
+| Fiona | Closest enemy | All enemies |
+
+Three things can redirect an **auto attack**, never a Tactics: McGregor's taunt, Marshall's focus order, and the fall of the target. Marshall's order wins over the taunt.
+
+## Status effects
+
+| Effect | From | What it does |
+|---|---|---|
+| **Stun** | Schuyler | 2 s. No auto attack, no counterattack. A Tactics that becomes ready fails and goes back on cooldown |
+| **Overwhelm** | Williams | No auto attack. Tactics and counterattacks still work |
+| **Disruption** | Schuyler | The next stat buff received is cancelled, then Disruption disappears |
+| **Taunt** | McGregor | Auto attacks go to McGregor. Tactics don't care |
+| **Mitigation** | Murphy | Cuts the next auto attack received, then one stack is lost. 3 stacks max. Never reduces a Tactics or a counterattack |
+| **Fury** | McGregor | +20% damage *over time* taken and −2.5% Attack per stack, 5 max, until the end of battle |
+| **Weakness Detection** | Marshall | +1% chance to be crit and +2% critical damage taken per stack, until the end of battle |
+| **Inductive Current, Burn, Radiation** | Tesla, Swift, Fiona | [Damage over time](Damage-Formula.md#damage-over-time) |
+
+A stun or an Overwhelm doesn't delay the shots that follow: the attacks missed are simply lost.
+
+---
 
 ## Tank
 
 ### Murphy
-- **Stand Firm**: the front row takes 18% less damage.
-- **Ironclad Barrier**: 32% less physical damage for the front row, 8 s.
-- *Mitigation* stacks (3 max) each cut **one auto attack** by 50%, or 75% with the level 30 weapon. They never reduce Tactics.
-- With the level 30 weapon, the stack from his auto attacks goes to the ally with the lowest HP.
+*Physical damage. Auto attack every 1.6 s.*
+
+| Skill | Effect |
+|---|---|
+| **Cannon Fire II** | 572.4%. Every 2 auto attacks, 1 Mitigation stack to a front-row ally |
+| **Ironclad Barrier II** (Tactics) | **Whole squad** takes 32% less *physical* damage for 8 s. 1 Mitigation stack to 3 allies [⚠](Game-Text-Errors.md) |
+| **Stand Firm** | Front row takes 18% less damage, all battle |
+| **Power Armor** (weapon 30) | Mitigation cuts 75% instead of 50% |
+
+- With Power Armor, the stack from his auto attacks goes to the ally with the **lowest HP percentage**. The three from his Tactics go to the front row first.
+- A Mitigation stack has no time limit: it waits for the next auto attack.
+- Ironclad Barrier covers the back row and the Overlord too, not only the front row as the game says.
+- His Barrier does nothing against energy damage: Kimberly, Stetmann, DVA, Schuyler and Tesla ignore it.
+- When several units act at the same instant, he goes **last**.
 
 ### Williams
-- **Iron Will**: +55% Defense for the whole team, 10 s. Enemies also take 12% more energy damage for 4 s.
-- Every 2 auto attacks, he locks the auto attacks of the front-row enemy with the **lowest Defense** for 1.3 s. That enemy can still use Tactics and counterattack.
+*Physical damage. Auto attack every 1.35 s.*
+
+| Skill | Effect |
+|---|---|
+| **Blast Shell II** | 474.7%. Every 2 auto attacks, Overwhelm for 1.3 s on the front-row enemy with the **lowest Defense** |
+| **Iron Will II** (Tactics) | +55% Defense for the whole squad, 10 s. All enemies take 12% more *energy* damage for 4 s [⚠](Game-Text-Errors.md) |
+| **Fire Lockdown** | After his Tactics, Overwhelm for 4 s on the back-row enemy with the **highest Defense** |
+| **All-Around Armor** | He takes 33% less damage |
+
+- Iron Will lasts longer (10 s) than its cooldown (9.09 s), so the Defense bonus is permanent after the first cast.
+- At 5 stars, the Defense bonus already covers the whole squad without the weapon. The energy damage bonus needs the level 30 weapon.
+- The energy bonus helps Kimberly, Stetmann, DVA, Schuyler and Tesla. Physical heroes get nothing from it.
+- His Overwhelm lasts 1.3 s out of every 2.7 s, so his front-row target loses roughly half of its auto attacks.
 
 ### Marshall
-- He attacks the enemy **directly opposite** his slot, not the closest one.
-- **Command Strategy**: +18% Attack and +10% critical rate for the team, 8 s. After its first use, your highest-Attack unit focuses Marshall's target with its auto attacks, even while taunted.
-- **Damage protection** (up to 13%) goes to the living ally with the highest Attack at the start of battle. Marshall can pick himself. It is chosen again every 90 s, sooner with cooldown speed.
-- "Highest Attack" ignores buffs and debuffs received during battle. Ties are broken at random.
-- Each auto attack makes the target easier to crit: 1% chance and 2% critical damage per stack, up to the number of Tank heroes.
-- Level 30 weapon: after 3 Tactics, the Tactics cooldown of your highest-Attack hero is reset. The reset comes 2 s later, so a hero who has just fired can fire again at once.
+*Physical damage. Auto attack every 1.25 s.*
+
+| Skill | Effect |
+|---|---|
+| **Command: Focus Fire** | 444.4% on the enemy **directly opposite**. 1 Weakness Detection stack |
+| **Command: Full Assault** (Tactics) | +18% Attack and +10% critical rate for the squad, 8 s |
+| **Rapid Start** | +32% cooldown speed for himself. The ally with the highest Attack takes 13% less damage |
+| **Command: Ultimate Reset** (weapon 30) | Every 3 Tactics, resets the Tactics of the ally with the highest Attack |
+
+- **Weakness Detection** goes up to 1 stack per Tank hero in the squad, 5 max.
+- **Focus order**: from his first Tactics, the ally with the highest Attack aims its auto attacks at Marshall's target. The order lasts 9 s and he renews it every 8.45 s, so it never really stops.
+- **Rapid Start's protection** is given when battle starts. Marshall can receive it himself. It is assigned again every 90 s, sooner with cooldown speed, among the living allies.
+- **Ultimate Reset** comes 2 s after his third Tactics. If that hero has just fired, it fires **again at once**. It also gives +10% Attack and +10% critical rate for 3 s.
+- His squad buff is up about 95% of the time.
 
 ### Kimberly
-- **Barrage Strike** fires 16 rockets at random enemies, one every 0.1 s. Each rocket picks its target when it leaves, so none is aimed at an enemy already dead.
-- Critical auto attacks give *Energy Amplification* stacks (up to the number of Tank heroes). Each stack gives +3% energy damage and one more rocket.
-- Level 30 weapon: from 4 stacks, each rocket splashes 5% of its damage to 3 other enemies, criticals included.
+*Energy damage. Auto attack every 1.55 s.*
+
+| Skill | Effect |
+|---|---|
+| **Energy Assault II** | 549.8% on the **closest** enemy. A critical hit gives 1 Energy Amplification stack [⚠](Game-Text-Errors.md) |
+| **Barrage Strike II** (Tactics) | 16 rockets of 337.5% on random enemies, one every 0.1 s |
+| **Energy Boost** | +32% energy damage |
+| **Lethal Fireworks** (weapon 30) | From 4 stacks, each rocket splashes 5% of its damage to 3 other enemies |
+
+- **Energy Amplification**: +3% energy damage and **+1 rocket** per stack, up to 1 per Tank hero, 5 max. Stacks last until the end of battle.
+- She needs at least 4 Tank heroes to reach the 4 stacks required by Lethal Fireworks.
+- Only her **auto attacks** build stacks. Critical rockets don't.
+- Each rocket picks its target when it leaves, so none is aimed at an enemy already dead.
+- The splash includes the critical of the rocket, and isn't recalculated against each target's Defense.
+- Critical rate is worth more on her than on most heroes: it also brings her stacks sooner.
 
 ### Stetmann
-- Extra damage against shields.
-- Every 3 auto attacks, he hits 3 back-row enemies.
-- His Tactics always fires all its shots: with fewer enemies left, some are hit several times.
-- Level 30 weapon: a full charge also gives him immunity to one control effect for 3 s.
+*Energy damage. Auto attack every 1.45 s.*
+
+| Skill | Effect |
+|---|---|
+| **Shield-Break Pulse** | 519.5%, plus 100% of Attack against shields |
+| **EM Charge** | Every 3 auto attacks, 120% on 3 back-row enemies, plus 100% of Attack against shields |
+| **Lightning Rush** (Tactics) | **5** shots of 805.9% on random enemies [⚠](Game-Text-Errors.md) |
+| **Critical Charge** | +32% critical rate |
+| **Tesla Barrier** (weapon 30) | When fully charged, blocks 1 control effect for 3 s |
+
+- The game announces 3 shots, but there are 5. With five enemies alive, each one is hit once. With fewer enemies, all 5 shots still leave and some targets are hit several times.
+- The "shield damage" part only exists if the target has a shield. It never touches HP.
+
+---
 
 ## Aircraft
 
 ### DVA
-- Starts battle with 2 charges per Aircraft hero (10 max). Each gives +3% energy damage, and each auto attack that hits uses one.
-- **Steel Barrage**: hits all enemies, then gives +20% attack speed per Aircraft hero for 5 s (5 stacks max).
-- Level 30 weapon: she strikes the 2 front-row enemies at the very start of battle.
+*Energy damage. Auto attack every 1.35 s, the first one at 1.65 s.*
+
+| Skill | Effect |
+|---|---|
+| **Vortex Missile II** | 474.7% |
+| **Steel Barrage II** (Tactics) | 836.6% on all enemies, then Storm Surge [⚠](Game-Text-Errors.md) |
+| **Precision Upgrade** | +32% critical rate |
+| **Overdrive** (weapon 30) | At the very start, 718.2% on the 2 front-row enemies, then Storm Surge |
+
+- **Vortex Overload**: 2 stacks per Aircraft hero at the start, 10 max. Each gives +3% energy damage. Every auto attack that hits uses one, and they **never come back**.
+- With 5 Aircraft heroes, that is +30% for her opening, gone after 10 auto attacks.
+- **Storm Surge**: +20% attack speed per Aircraft hero, 5 stacks max, for 5 s. It speeds up auto attacks only.
+- Both depend on the number of Aircraft heroes in the squad, herself included.
 
 ### Carlie
-- Enemy auto attacks deal 12% less damage **while she is alive**. The effect ends when she falls.
-- **Inferno Blaze** hits everyone and lowers their energy damage by 16.5% for 5 s. A second strike, 0.3 s later, hits the back row and lowers Attack by 15%.
+*Physical damage. Auto attack every 1 s.*
+
+| Skill | Effect |
+|---|---|
+| **Dual-string Rocket** | Auto attack on the closest enemy |
+| **Inferno Blaze II** (Tactics) | 207.5% on all enemies, who deal 16.5% less *energy* damage for 5 s |
+| **Second strike** | 0.3 s later, 360% on 1 back-row enemy, whose Attack drops by 15% for 5 s |
+| **Energy Adaption II** | She takes 44% less energy damage. Enemy auto attacks deal 12% less damage |
+| **Pebble Strike!** (weapon 30) | Summons Pebble, see below |
+
+- The −12% on enemy auto attacks **ends when she falls**. It doesn't affect counterattacks.
+- The second strike has a fixed 360%: it doesn't grow with the skill level.
+- **Pebble** (**expected**, from the skill text): arrives on her second Tactics or when she falls, only once. Enemy auto attacks deal 8% less damage, and one enemy takes 360% and loses 15% Attack for 5 s.
 
 ### Lucius
-- Every 2 auto attacks, he shields the ally with the lowest HP *percentage* for 3 s. The shield is worth 2.5% of **his own** max HP. A new one refills the previous one instead of adding to it.
-- **Knight's Spirit** shields all heroes for 8 s and lowers their energy damage taken by 23%. Aircraft heroes get another 15%.
-- Level 30 weapon: when one of his shields **breaks**, its owner gains +6% attack speed for 5 s, up to 3 stacks. It doesn't create a new shield.
-- His shields scale with his HP, so HP gear on him protects the whole team.
+*Physical damage. Auto attack every 1 s.*
+
+| Skill | Effect |
+|---|---|
+| **Lightning Triple Strike II** | 361.1% on a random front-row enemy. Every 2 auto attacks, a small shield for 3 s [⚠](Game-Text-Errors.md) |
+| **Knight's Spirit II** (Tactics) | Squad takes 23.2% less energy damage, plus a shield, for 8 s [⚠](Game-Text-Errors.md) |
+| **Silver Armor** | Front row takes 14% less damage and another 14% less energy damage |
+| **Shield Breaker** | When one of his shields breaks, its holder gains +6% attack speed for 5 s, 3 stacks max |
+
+- Each shield is worth **2.5% of Lucius's max HP**, not the holder's. HP gear on him protects the whole squad.
+- The small shield goes to the hero with the lowest HP *percentage*, never to the Overlord. A new one refills the previous one instead of adding to it.
+- Aircraft heroes get **another 15%** energy reduction from Knight's Spirit. The game doesn't mention it.
+- Shield Breaker needs the shield to be **broken by damage**. A shield that simply expires gives nothing. It never creates a new shield.
+- He is at his best against energy damage. Against a physical squad, only the shields and half of Silver Armor remain.
 
 ### Schuyler
-- **Blast Frenzy**: hits 3 enemies, back row first. Each has a 20% chance to be stunned for 2 s. If the stun fails, *Disruption* applies for 9 s.
-- A stunned enemy whose Tactics is ready **wastes it**: it fails and goes back on cooldown.
-- *Disruption* cancels the next stat buff the target would receive.
-- Level 30 weapon: the first Tactics is guaranteed to stun at least one enemy.
+*Energy damage. Auto attack every 1 s.*
+
+| Skill | Effect |
+|---|---|
+| **Disruptive Beam** | 361.1%, 20% chance to apply Disruption for 2 s |
+| **Plasma Blast** (Tactics) | 1084% on 3 enemies, back row first. 20% chance each to Stun for 2 s, otherwise Disruption for 9 s [⚠](Game-Text-Errors.md) |
+| **Antimatter Armor** | +43% Attack |
+| **EMP Overdrive** (weapon 30) | The first Tactics is sure to stun at least 1 enemy |
+
+- Plasma Blast stuns or disrupts **when it is fired**, not when it lands. The Disruption from her auto attack applies on impact.
+- When several units act at the same instant, she goes **first**. Enemy buffs cast at that moment are already cancelled by her Disruption.
+- EMP Overdrive hits a back-row enemy just before the first Tactics of the battle, so that hero usually **wastes its opening Tactics**.
+- Disruption lasts about as long as her cooldown: back-row heroes regularly lose the first buff they receive.
+- The game says 20% for the stun. Over about 1,800 targets, we counted 15%.
 
 ### Morrison
-- **Armor-Piercing Shot**: 20 hits on random enemies, each aimed as it leaves. Each lowers Defense by 5%, up to 5 stacks, for 9 s.
-- Some of his shells deal a percentage of the target's **current** HP, so they are strongest early.
+*Physical damage. Auto attack every 1 s.*
+
+| Skill | Effect |
+|---|---|
+| **Annihilation Shots** | 361.1%. Every 5 auto attacks, a Devastation Shell worth 3% of the target's current HP |
+| **Devastation Barrage** (Tactics) | 20 shots of 230.8%, each lowering Defense by 5%. Then a Devastation Shell worth 10% of current HP [⚠](Game-Text-Errors.md) |
+| **Full Firepower** | +32% physical damage |
+| **Explosive AP Rounds** (weapon 30) | A Devastation Shell also lowers Defense by 10% for 5 s |
+
+- The Defense reduction stacks up to 5 times (−25%), and each stack lasts 9 s. It helps the whole squad.
+- The text says "random enemy", but the barrage **favours the front row**: with everyone alive, about one shot in three goes to the back row.
+- Each shot picks its target when it leaves.
+- Devastation Shells aim at the enemy with the **highest current HP**. They use *current* HP, so they are strongest early and never finish a target.
+
+---
 
 ## Missile
 
 ### Tesla
-- *Inductive Current*: see [damage over time](Damage-Formula.md#damage-over-time). 3 stacks per Missile hero, 15 max.
-- **Electric Grid Lockdown** hits 3 enemies, back row first, and adds 2 stacks to each.
-- A target already at the maximum refuses new stacks. The old ones keep running.
-- Level 30 weapon: each auto attack, counterattacks included, adds 1 stack to a random **back-row** enemy, never the one he just hit. His Tactics also deals +1% damage per stack on the target, up to 15%.
+*Energy damage. Auto attack every 1.35 s, almost instant (0.2 s).*
+
+| Skill | Effect |
+|---|---|
+| **Lightning Chain II** | 474.7% and 1 Inductive Current stack |
+| **Electric Grid Lockdown II** (Tactics) | 1312% on 3 enemies, back row first, and 2 stacks each |
+| **Electric Power Boost** | +32% energy damage |
+| **EM Induction** (weapon 30) | See below |
+
+- **Inductive Current**: 3% of his Attack every second for 30 s. 3 stacks per Missile hero, 15 max.
+- At the maximum, new stacks are **refused**. The old ones keep running with the value they had when applied.
+- **EM Induction** has two effects:
+  - Each auto attack, counterattacks included, adds 1 stack to a random **back-row** enemy, never the one he just hit.
+  - His Tactics deals +1% damage per stack already on the target, up to 15%.
 
 ### Swift
-- **Targeted Strike** aims at the enemy with the lowest HP *percentage*. At the start, when everyone is full, the target is random.
-- His Tactics always fires its 3 shots: with fewer enemies left, some are hit several times.
-- *Burn* is worth **10% of his Attack per second** for 10 s (8% before 16 December 2026).
-- With the level 10 weapon, each Tactics gives him +10% Attack until the end of battle, up to 4 times. He gets stronger in long fights.
+*Physical damage. Auto attack every 1.35 s.*
+
+| Skill | Effect |
+|---|---|
+| **Targeted Strike II** | 475.1% on the enemy with the lowest HP percentage, and 1 Burn stack [⚠](Game-Text-Errors.md) |
+| **Weakness Targeting II** (Tactics) | 903.5% on 3 random enemies, and 1 Burn stack each [⚠](Game-Text-Errors.md) |
+| **Precise Guidance** | +32% critical rate |
+| **Winning Pursuit** (weapon 30) | With each Tactics, one more shot of 800% on the enemy with the most Burn stacks, and 1 Burn stack |
+
+- **Burn**: 10% of his Attack every second for 10 s (8% before 16 December 2026). 1 stack per Missile hero, 5 max. At the maximum, new stacks are refused.
+- The "small radius" of his auto attack hits a single enemy, never its neighbours.
+- At the start, everyone is at 100% HP, so his first target is **random**. That first choice often decides who he keeps shooting.
+- Each Tactics gives him **+10% Attack until the end of battle**, up to 4 times (5% at low stars). The text doesn't mention it. He gets stronger in long fights.
+- His first Tactics also makes him take 5% less damage until the end of battle. This doesn't stack.
+- His Tactics always fires its 3 shots, even at a single enemy.
 
 ### McGregor
-- **Unyielding Heart** taunts 4 enemies for 8 s and lowers their Attack. Taunted enemies aim their **auto attacks** at him. Tactics ignore the taunt.
-- His stacks last until the end of battle (5 max). Each makes the target take **20% more damage over time** and lose 2.5% Attack. Direct hits don't benefit from the 20%.
-- This makes him a natural partner for Tesla and Swift.
+*Physical damage. Auto attack every 1.35 s.*
+
+| Skill | Effect |
+|---|---|
+| **Relentless Assault** | Hits a random front-row enemy and adds 1 Fury stack |
+| **Indomitable Force** (Tactics) | Taunts 4 enemies for 8 s, back row first. −18% Attack for 6 s and 1 Fury stack each [⚠](Game-Text-Errors.md) |
+| **HP Boost** | Despite its name: he takes 33% less damage |
+| **Winning Pursuit** (weapon 30) | After his Tactics, Ironclad mode for 8 s |
+
+- Before the level 10 weapon, his taunt picks the **front row** first and gives no Fury. It already hits 4 enemies, not 2 as the game says.
+- The Attack reduction ends 2 s before the taunt.
+- Taunted enemies aim only their auto attacks at him.
+- **Fury** doesn't increase direct hits. It multiplies the damage over time of Tesla, Swift and Fiona, up to ×2 with 5 stacks. It counts when the damage over time is applied, so stack Fury first.
+- **Ironclad**: he takes 5% less damage and fires 2 shells per shot, but his attack speed drops by 25% and each shell deals 25% less. In total, about **+12% auto-attack damage**.
 
 ### Adam
-- **Counter Defense**: heroes who are hit answer with an auto attack, at most once per second each. At high stars this covers the whole team.
-- The front row takes 14% less damage. For Missile heroes, this doubles during Counter Defense.
-- Since counterattacks need incoming hits, he is strongest against enemies that attack often.
+*Physical damage. Auto attack every 1 s.*
+
+| Skill | Effect |
+|---|---|
+| **MK43 Machine Gun** | Hits a random enemy |
+| **Counter Defense II** (Tactics) | The whole squad counterattacks for 9.4 s and gains +10% Defense [⚠](Game-Text-Errors.md) |
+| **Spike Armor II** | Front row takes 14% less damage. Squad counterattacks deal 6% more damage |
+| **Armor Break Counter** (weapon 30) | Every 6 squad counterattacks, a 170% shot on the closest enemy, who takes 6% more damage from auto attacks and counterattacks for 4 s |
+
+- Counter Defense lasts 7 s + 0.06 s per skill level. From level 35, it lasts longer than its cooldown and never stops.
+- Before the level 10 weapon, only Adam, the front row and the Overlord counterattack.
+- Front-row **Missile** heroes take another 14% less damage during Counter Defense.
+
+**How counterattacks work**
+- A unit that is hit answers with its own auto attack, **at its attacker**, at most once per second.
+- A counterattack applies everything an auto attack does: Burn, Inductive Current, Fury, Weakness Detection...
+- Both auto attacks and Tactics can trigger one.
+- Nothing answers damage over time, a hit that stuns, or a hit that kills. A stunned unit doesn't answer.
+- He is therefore strongest against enemies that hit often, with heroes whose auto attacks apply stacks.
 
 ### Fiona
-- **Double Trajectory** adds a *Radiation* stack that deals damage over time.
-- Level 30 weapon: **Atomic Blast** also removes 2 enemy buffs.
+*Physical damage. Auto attack every 1.35 s.*
+
+| Skill | Effect |
+|---|---|
+| **Double Trajectory II** | 474.7% and 1 Radiation stack |
+| **Atomic Blast II** (Tactics) | 836.6% on all enemies. Removes 2 hero buffs in total |
+| **Ballistic Boost** | +32% physical damage |
+
+- **Radiation**: damage every second for 20 s, 10 stacks max. Unlike Tesla's and Swift's effects, the limit doesn't depend on the number of Missile heroes.
+- Removing 2 buffs is a total for all enemies, not 2 each. Only buffs applied **by heroes** count.
+- Her Tactics hits everyone, so it loses value as enemies fall.
+
+---
 
 ## Exclusive weapon milestones
 
@@ -98,3 +316,23 @@ Every hero here also has Super Sensing: +20% HP, Attack and Defense, and +10% co
 | 10 | Improves another skill, usually the Tactics |
 | 20 | Type Specialist: +7.5% HP, Attack and Defense for all your heroes of that type |
 | 30 | A new effect or a major upgrade |
+
+What the first two milestones add:
+
+| Hero | Level 1 | Level 10 |
+|---|---|---|
+| Murphy | Mitigation every 2 auto attacks | Mitigation on 3 allies |
+| Williams | Overwhelm every 2 auto attacks | Fire Lockdown |
+| Marshall | Attacks the opposite enemy, Weakness Detection | Critical rate bonus, focus order |
+| Kimberly | Energy Amplification | 1 more rocket per stack |
+| Stetmann | Damage against shields | EM Charge |
+| DVA | Vortex Overload | Storm Surge |
+| Carlie | −12% enemy auto-attack damage | Second strike |
+| Lucius | Small shields, Shield Breaker | Shield on the whole squad |
+| Schuyler | Disruption on auto attacks | Disruption when the stun fails |
+| Morrison | Devastation Shell every 5 auto attacks | Devastation Shell after the barrage |
+| Tesla | Inductive Current on auto attacks | Inductive Current on the Tactics |
+| Swift | Burn on auto attacks | Burn on the Tactics, −5% damage taken |
+| McGregor | Fury on auto attacks | Taunts the back row first, Fury |
+| Adam | +6% counterattack damage | Whole squad counterattacks, Defense bonus |
+| Fiona | Radiation | Removes enemy buffs |
