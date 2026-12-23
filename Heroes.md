@@ -4,9 +4,9 @@ How the skills of 15 heroes really behave in battle.
 
 > **⚠ marks a skill whose in-game text is wrong.** This page gives the real behaviour. The full list is in [When the game text is wrong](Game-Text-Errors.md).
 
-Percentages are for 5-star heroes with level 40 skills and a level 30 exclusive weapon, unless noted. For other levels, see [Skill scaling](Skill-Scaling.md).
+Percentages are for 5-star heroes with level 40 skills and a level 30 exclusive weapon, unless noted. For other levels, see [Skill scaling](Skill-Scaling.md). For fewer stars, see [What stars change](#what-stars-change).
 
-**Contents:** [Rules for every hero](#rules-for-every-hero) · [Who aims at whom](#who-aims-at-whom) · [Status effects](#status-effects) · [Tank](#tank) · [Aircraft](#aircraft) · [Missile](#missile) · [Exclusive weapons](#exclusive-weapon-milestones)
+**Contents:** [Rules for every hero](#rules-for-every-hero) · [Who aims at whom](#who-aims-at-whom) · [Status effects](#status-effects) · [What stars change](#what-stars-change) · [Tank](#tank) · [Aircraft](#aircraft) · [Missile](#missile) · [Exclusive weapons](#exclusive-weapon-milestones)
 
 ## Rules for every hero
 
@@ -56,6 +56,32 @@ Three things can redirect an **auto attack**, never a Tactics: McGregor's taunt,
 
 A stun or an Overwhelm doesn't delay the shots that follow: the attacks missed are simply lost.
 
+## What stars change
+
+Stars don't only raise numbers: some change who a Tactics reaches. These bonuses come from the stars, **not from the exclusive weapon**.
+
+| Hero | Tactics | 0–1★ | 2★ | 3★ | 4★ | 5★ |
+|---|---|---|---|---|---|---|
+| **Murphy** | Ironclad Barrier protects | Front row | Front row | Front row | **Whole squad** | Whole squad |
+| **Williams** | Iron Will protects | Front row | Front row | **Whole squad** | Whole squad | Whole squad |
+| **Kimberly** | Rockets | 8 | 12 | 12 | 16 | 16 |
+| **Stetmann** | Electric balls | 3 | 4 | 4 | 5 | 5 |
+| **Morrison** | Shots | 10 | 15 | 15 | 20 | 20 |
+| **Schuyler** | Targets | 1 | 2 | 2 | 3 | 3 |
+| **McGregor** | Enemies taunted | 2 | 3 | 3 | 4 | 4 |
+| **Swift** | Attack gained per Tactics, 4 times at most | None | +5% | +5% | +10% | +10% |
+| **Lucius** | Extra energy protection for Aircraft heroes | None | 7% | 7% | 15% | 15% |
+
+With the level 30 weapon, Stetmann always fires 5 balls.
+
+Durations and values grow too:
+
+- **Murphy**: the Barrier lasts 6 s at 1★, 7 s at 3★ and 8 s at 5★. It gets 5% stronger at 2★.
+- **Williams**: +10% Defense at 1★ and again at 4★. Iron Will lasts 8 s at 2★ and 10 s at 5★.
+- **Marshall**: +10% critical rate for the squad at 2★. +3% Attack at 3★ and at 5★. Full Assault lasts 7 s at 1★ and 8 s at 4★.
+- **Kimberly**: more damage per rocket at 1★, 3★ and 5★.
+- **McGregor**: 2% more Attack reduction at 1★, 3★ and 5★.
+
 ---
 
 ## Tank
@@ -72,7 +98,7 @@ A stun or an Overwhelm doesn't delay the shots that follow: the attacks missed a
 
 - With Power Armor, the stack from his auto attacks goes to the ally with the **lowest HP percentage**. The three from his Tactics go to the front row first.
 - A Mitigation stack has no time limit: it waits for the next auto attack.
-- Ironclad Barrier covers the back row and the Overlord too, not only the front row as the game says.
+- From 4 stars, Ironclad Barrier covers the back row and the Overlord too. This comes from his stars, not from his weapon.
 - His Barrier does nothing against energy damage: Kimberly, Stetmann, DVA, Schuyler and Tesla ignore it.
 - When several units act at the same instant, he goes **last**.
 
@@ -82,12 +108,12 @@ A stun or an Overwhelm doesn't delay the shots that follow: the attacks missed a
 | Skill | Effect |
 |---|---|
 | **Blast Shell II** | 474.7%. Every 2 auto attacks, Overwhelm for 1.3 s on the front-row enemy with the **lowest Defense** |
-| **Iron Will II** (Tactics) | +55% Defense for the whole squad, 10 s. All enemies take 12% more *energy* damage for 4 s [⚠](Game-Text-Errors.md) |
+| **Iron Will II** (Tactics) | +55% Defense for the whole squad, 10 s. All enemies take 12% more *energy* damage for 4 s |
 | **Fire Lockdown** | After his Tactics, Overwhelm for 4 s on the back-row enemy with the **highest Defense** |
 | **All-Around Armor** | He takes 33% less damage |
 
 - Iron Will lasts longer (10 s) than its cooldown (9.09 s), so the Defense bonus is permanent after the first cast.
-- At 5 stars, the Defense bonus already covers the whole squad without the weapon. The energy damage bonus needs the level 30 weapon.
+- From 3 stars, the Defense bonus covers the whole squad, even without the weapon. The energy damage bonus needs the level 30 weapon.
 - The energy bonus helps Kimberly, Stetmann, DVA, Schuyler and Tesla. Physical heroes get nothing from it.
 - His Overwhelm lasts 1.3 s out of every 2.7 s, so his front-row target loses roughly half of its auto attacks.
 
@@ -131,11 +157,11 @@ A stun or an Overwhelm doesn't delay the shots that follow: the attacks missed a
 |---|---|
 | **Shield-Break Pulse** | 519.5%, plus 100% of Attack against shields |
 | **EM Charge** | Every 3 auto attacks, 120% on 3 back-row enemies, plus 100% of Attack against shields |
-| **Lightning Rush** (Tactics) | **5** shots of 805.9% on random enemies [⚠](Game-Text-Errors.md) |
+| **Lightning Rush** (Tactics) | **5** shots of 805.9% on random enemies |
 | **Critical Charge** | +32% critical rate |
 | **Tesla Barrier** (weapon 30) | When fully charged, blocks 1 control effect for 3 s |
 
-- The game announces 3 shots, but there are 5. With five enemies alive, each one is hit once. With fewer enemies, all 5 shots still leave and some targets are hit several times.
+- With five enemies alive, each one is hit once. With fewer enemies, all 5 shots still leave and some targets are hit several times.
 - The "shield damage" part only exists if the target has a shield. It never touches HP.
 
 ---
@@ -245,14 +271,14 @@ A stun or an Overwhelm doesn't delay the shots that follow: the attacks missed a
 | Skill | Effect |
 |---|---|
 | **Targeted Strike II** | 475.1% on the enemy with the lowest HP percentage, and 1 Burn stack [⚠](Game-Text-Errors.md) |
-| **Weakness Targeting II** (Tactics) | 903.5% on 3 random enemies, and 1 Burn stack each [⚠](Game-Text-Errors.md) |
+| **Weakness Targeting II** (Tactics) | 903.5% on 3 random enemies, and 1 Burn stack each. He gains +10% Attack [⚠](Game-Text-Errors.md) |
 | **Precise Guidance** | +32% critical rate |
 | **Winning Pursuit** (weapon 30) | With each Tactics, one more shot of 800% on the enemy with the most Burn stacks, and 1 Burn stack |
 
 - **Burn**: 10% of his Attack every second for 10 s (8% before 16 December 2026). 1 stack per Missile hero, 5 max. At the maximum, new stacks are refused.
 - The "small radius" of his auto attack hits a single enemy, never its neighbours.
 - At the start, everyone is at 100% HP, so his first target is **random**. That first choice often decides who he keeps shooting.
-- Each Tactics gives him **+10% Attack until the end of battle**, up to 4 times (5% at low stars). The text doesn't mention it. He gets stronger in long fights.
+- Each Tactics gives him **+10% Attack until the end of battle**, up to 4 times (5% at 2 and 3 stars). The game says it stacks infinitely, but it stops at 4.
 - His first Tactics also makes him take 5% less damage until the end of battle. This doesn't stack.
 - His Tactics always fires its 3 shots, even at a single enemy.
 
@@ -266,7 +292,7 @@ A stun or an Overwhelm doesn't delay the shots that follow: the attacks missed a
 | **HP Boost** | Despite its name: he takes 33% less damage |
 | **Winning Pursuit** (weapon 30) | After his Tactics, Ironclad mode for 8 s |
 
-- Before the level 10 weapon, his taunt picks the **front row** first and gives no Fury. It already hits 4 enemies, not 2 as the game says.
+- Before the level 10 weapon, his taunt picks the **front row** first and gives no Fury. The number of enemies depends on his stars, not on the weapon.
 - The Attack reduction ends 2 s before the taunt.
 - Taunted enemies aim only their auto attacks at him.
 - **Fury** doesn't increase direct hits. It multiplies the damage over time of Tesla, Swift and Fiona, up to ×2 with 5 stacks. It counts when the damage over time is applied, so stack Fury first.

@@ -6,7 +6,7 @@ This is an unofficial, fan-made wiki. It is not affiliated with the game's publi
 
 ## The game text is sometimes wrong
 
-> Stetmann's Tactics fires **5** shots, not 3. Murphy's Barrier protects the **whole squad**, not only the front row. Kimberly's auto attack isn't random at all.
+> Kimberly's auto attack isn't random at all. Swift's "infinite" Attack bonus stops at **4** stacks. Schuyler stuns about 15% of the time, not 20%.
 >
 > **[See everything the game gets wrong →](Game-Text-Errors.md)**
 

@@ -2,35 +2,21 @@
 
 What the skill description says, and what really happens in battle.
 
-Everything here was checked in real battles, with 5-star heroes. The game may fix a text or a skill at any time. Last review: December 2026.
+Everything here was checked in real battles. A skill's main description ignores the [star bonuses](Heroes.md#what-stars-change), which the game lists separately: those are not errors and are not on this page. The game may fix a text or a skill at any time. Last review: December 2026.
 
 ## The big ones
-
-> ### Stetmann fires 5 shots, not 3
-> 🎮 **The game says:** *"Shoots 3 electric balls"* (Lightning Rush)
->
-> ✅ **In battle:** **5** shots, one on each enemy when all five are alive.
->
-> 💡 His Tactics is worth about 67% more than its description.
-
-> ### Murphy protects everyone
-> 🎮 **The game says:** *"reduces your front row's Physical Damage taken"* (Ironclad Barrier)
->
-> ✅ **In battle:** the **whole squad** is protected, back row and Overlord included.
->
-> 💡 He also keeps your damage dealers alive against physical squads.
 
 > ### Kimberly's auto attack isn't random
 > 🎮 **The game says:** *"to 1 random enemy"* (Energy Assault)
 >
 > ✅ **In battle:** always the **closest** enemy, so the front row first. Only the rockets of her Tactics are random.
 
-> ### Swift grows stronger all battle long
-> 🎮 **The game says:** nothing.
+> ### Swift's Attack bonus has a limit
+> 🎮 **The game says:** *"This effect can stack infinitely"* (Weakness Targeting, star bonus)
 >
-> ✅ **In battle:** each Tactics gives him **+10% Attack** until the end, up to 4 times.
+> ✅ **In battle:** it stops at **4 stacks**, however long the fight.
 >
-> 💡 After four Tactics, that's +40% Attack. He is better in long fights than he looks.
+> 💡 That's +20% Attack at 2 and 3 stars, +40% at 4 and 5 stars. He reaches it with his fourth Tactics.
 
 ## Wrong numbers
 
@@ -41,13 +27,12 @@ Everything here was checked in real battles, with 5-star heroes. The game may fi
 | McGregor | Indomitable Force | Attack reduced for 8 s | **6 s**. Only the taunt lasts 8 s |
 | DVA | Storm Surge | Lasts 4 s | **5 s** |
 | Schuyler | Plasma Blast | 20% chance to stun | **About 15%**, over 1,800 targets |
+| Overlord | Overlord's Armor, below 4 stars | Auto-attack protection lasts 7 s | **9 s** since December 2026 (seen from 2 to 6 stars) |
 
 ## Wrong targets
 
 | Hero | Skill | 🎮 The game says | ✅ In battle |
 |---|---|---|---|
-| Williams | Iron Will, before the level 30 weapon | 2 allies in the front row | The **whole squad** |
-| McGregor | Unyielding Heart, before the level 10 weapon | Taunts 2 enemies | Taunts **4** |
 | Murphy | Ironclad Barrier II, before the level 30 weapon | Mitigation for 3 random allies | **Front row first** |
 | Morrison | Devastation Barrage | Random enemies | The **front row** gets about two shots in three |
 | Swift | Targeted Strike II | Hits "in a small radius" | **One** enemy only |
@@ -58,8 +43,6 @@ Everything here was checked in real battles, with 5-star heroes. The game may fi
 
 | Hero | Hidden effect |
 |---|---|
-| Swift | +10% Attack per Tactics, up to 4 times |
-| Lucius | Knight's Spirit gives **Aircraft** heroes another 15% energy damage reduction |
 | Tesla, Swift | At maximum stacks, new damage over time is **refused**: the old stacks are not renewed |
 | Schuyler | Plasma Blast stuns when it is **fired**, before the hit lands |
 | Marshall | Full Assault's order wins over McGregor's taunt |

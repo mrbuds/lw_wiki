@@ -51,7 +51,7 @@ These are the versions with a level 10+ exclusive weapon. Coefficients are multi
 - **Swift** adds one hit of 8.00 with the level 30 weapon, not included.
 - **DVA** opens the battle with 7.18 on two front-row enemies with the level 30 weapon, not included.
 - **Tesla** gets +1% per Inductive Current stack on the target with the level 30 weapon, up to 15%. Its extra stack per auto attack is not included.
-- **Stetmann** fires 5 shots, although the [game text](Game-Text-Errors.md) says 3.
+- **Stetmann** fires 5 shots at 4 and 5 stars. He starts with 3, and gains one at 2 stars and one at 4 stars.
 - **Morrison** also fires a shell worth 10% of the target's current HP.
 
 ### When enemies fall
