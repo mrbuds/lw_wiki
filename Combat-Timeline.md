@@ -60,6 +60,12 @@ Who shoots whom, when nothing diverts the shot (same slot numbers on both sides)
 - Shields up to 680,000 (little zombies) and 880,000 (Doom Elites) are confirmed in real battles. Higher ones are **expected**.
 - The Doom Walker at level 260 has the same chip: 880,000 per enemy.
 
+## End of the battle
+
+- The battle stops **the instant** the last unit of one side falls. Hits still in the air are lost.
+- A double knockout therefore doesn't happen: one side always has a survivor. We never saw one in more than 9,000 battles.
+- An Overlord left alone keeps fighting until it falls.
+
 ## Damage in the battle report
 
 - Damage absorbed by a shield **counts** as damage dealt.
