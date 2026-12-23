@@ -45,6 +45,25 @@ Who shoots whom, when nothing diverts the shot (same slot numbers on both sides)
 
 - Shields absorb damage before HP.
 - With several shields, the one closest to expiring is used first.
+- Season 5 monsters have a drone with a **shield chip**. It shields the whole enemy squad, Overlord included, for 9 s at the start of the battle, then again every 90 s.
+
+| Shield per enemy hero | Little zombie, from level | Doom Elite, from level |
+|---|---|---|
+| 280,000 | 1 | 1 |
+| 480,000 | 14 | 12 |
+| 680,000 | 18 | 16 |
+| 880,000 | 38 | 26 |
+| 1,080,000 | 105 | 46 |
+| 1,280,000 | | 66 |
+| 1,480,000 | | 106 |
+
+- Shields up to 680,000 (little zombies) and 880,000 (Doom Elites) are confirmed in real battles. Higher ones are **expected**.
+- The Doom Walker at level 260 has the same chip: 880,000 per enemy.
+
+## Damage in the battle report
+
+- Damage absorbed by a shield **counts** as damage dealt.
+- The excess of the killing hit **doesn't count**: a 900k hit on an enemy with 200k HP left adds only 200k. On short fights, heroes with big hits therefore look weaker than they are.
 
 ## Control effects
 
