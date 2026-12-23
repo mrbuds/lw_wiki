@@ -87,6 +87,8 @@ Who shoots whom, when nothing diverts the shot (same slot numbers on both sides)
 ## Combat drone
 
 - The drone fires every 9 s.
+- It hits the front row first, then **random** enemies in the back row.
+- Its shots land instantly, before any skill cast at the same moment. If the drone kills an enemy at 9 s, a Tactics skill fired at 9 s picks another target and isn't wasted.
 - Its shot also makes the targets take **25% more damage for 4 s**.
 - Chips with no cooldown of their own trigger with each drone shot.
 
