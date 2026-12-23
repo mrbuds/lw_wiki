@@ -310,6 +310,7 @@ Durations and values grow too:
 
 - Counter Defense lasts 7 s + 0.06 s per skill level. From level 35, it lasts longer than its cooldown and never stops.
 - Before the level 10 weapon, only Adam, the front row and the Overlord counterattack.
+- Armor Break Counter fires the moment the sixth counterattack is **launched**; the Overlord's counterattacks count too. It flies at half the usual speed, about 2.3 s to the front row, and its 6% starts on impact. The 6% never applies to Tactics.
 - Front-row **Missile** heroes take another 14% less damage during Counter Defense.
 
 **How counterattacks work**
