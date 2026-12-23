@@ -259,6 +259,7 @@ Durations and values grow too:
 | **Electric Power Boost** | +32% energy damage |
 | **EM Induction** (weapon 30) | See below |
 
+- Each critical of Lightning Chain II counts **twice** for the Overlord's [Furious Hunt](Overlord.md#what-each-skill-does).
 - **Inductive Current**: 3% of his Attack every second for 30 s. 3 stacks per Missile hero, 15 max.
 - At the maximum, new stacks are **refused**. The old ones keep running with the value they had when applied.
 - **EM Induction** has two effects:
