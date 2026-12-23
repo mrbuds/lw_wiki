@@ -4,6 +4,7 @@
 
 - **Auto attacks** follow their own interval (1 s to 1.6 s for most heroes). Cooldown bonuses don't affect it. Only *attack speed* does.
 - **Tactics** cooldown = base ÷ (1 + cooldown bonus). With Super Sensing (+10%), a 10 s skill fires every **9.09 s**.
+- Most heroes fire their first auto attack after one full interval. Two exceptions: **DVA** starts at 1.65 s, then fires every 1.35 s; **Scarlett** starts at 1 s, then fires every 4 s.
 - The first Tactics skill also waits for its cooldown: nobody opens with a Tactics at 0 s.
 - **Attack speed buffs** speed up auto attacks only.
 
@@ -17,6 +18,19 @@ When several units act at the same instant, Schuyler goes first and Murphy last.
 ```
 
 A normal auto attack hits the **closest living enemy**. When that enemy falls, the next closest is chosen. Slots 1 and 2 therefore take most of the damage, but many skills ignore this rule: see [Hero mechanics](Heroes.md).
+
+Who shoots whom, when nothing diverts the shot (same slot numbers on both sides):
+
+| Shooter's slot | Front row standing | Only the back row left |
+|---|---|---|
+| 1 | 1 | 3 |
+| 2 | 2 | **5** |
+| 3 | 1 | 3 |
+| 4 | **1** | 4 |
+| 5 | 2 | 5 |
+
+- Slot 4 is at equal distance from both front slots: it picks slot 1.
+- Once the front row has fallen, slots 1 and 2 are at equal distance from two back slots. They pick the one on the **outside** (3 or 5), so slot 4 is the least targeted.
 
 ## Flight time
 
