@@ -36,10 +36,12 @@ A normal auto attack hits the **closest living enemy**. When that enemy falls, t
 
 | Effect | Auto attacks | Tactics | Counterattacks |
 |---|---|---|---|
-| **Stun** (Schuyler) | Blocked | **Fails and goes back on cooldown** | Unknown |
+| **Stun** (Schuyler, season missile vehicles) | Blocked | **Fails and goes back on cooldown** | Blocked |
 | **Auto-attack lock** (Williams) | Blocked | Works | Works |
 | **Disruption** (Schuyler) | Works | Works | Works |
 
+- A stun lasts 2 s. A support Tactics already launched still takes effect: only the moment of launch counts.
+- **The missile vehicle in season monster squads stuns almost every time** (over 90% of its Tactics hits). It aims at one unit of your front row, Overlord included, about every 8 to 9 s. The stun starts when the missile lands, a little over 1 s after launch.
 - Disruption cancels the next stat buff the target would receive.
 - Taunt (McGregor) redirects auto attacks, not Tactics. A hero following Marshall's target ignores it.
 

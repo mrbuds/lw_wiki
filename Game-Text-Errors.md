@@ -26,7 +26,10 @@ Everything here was checked in real battles. A skill's main description ignores 
 | Lucius | Lightning Triple Strike II, Knight's Spirit II | Shields worth 3% of his max HP | **2.5%** |
 | McGregor | Indomitable Force | Attack reduced for 8 s | **6 s**. Only the taunt lasts 8 s |
 | DVA | Storm Surge | Lasts 4 s | **5 s** |
-| Schuyler | Plasma Blast | 20% chance to stun | **About 15%**, over 1,800 targets |
+| Schuyler | Plasma Blast | 20% chance to stun | **About 15%**, over 3,400 targets (basic and improved versions) |
+| Overlord | Brutal Roar, 3 stars | Critical rate drain +1% | Enemies take **+1% critical damage** instead |
+| Overlord | Brutal Roar, 5 stars | Enemies take +1% critical damage | Base critical rate drain goes **from 2% to 4%** |
+| Overlord | Brutal Roar, 6 stars | Critical rate drain +1% | Lasts **25 s instead of 20 s** |
 | Overlord | Overlord's Armor, below 4 stars | Auto-attack protection lasts 7 s | **9 s** since December 2026 (seen from 2 to 6 stars) |
 
 ## Wrong targets
