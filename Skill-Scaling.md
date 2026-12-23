@@ -50,7 +50,7 @@ These are the versions with a level 10+ exclusive weapon. Coefficients are multi
 - **Carlie** adds a second hit of 3.60 on one back-row enemy, included in the total.
 - **Swift** adds one hit of 8.00 with the level 30 weapon, not included.
 - **DVA** opens the battle with 7.18 on two front-row enemies with the level 30 weapon, not included.
-- **Tesla** gets +1% per Inductive Current stack on the target with the level 30 weapon, up to 15%.
+- **Tesla** gets +1% per Inductive Current stack on the target with the level 30 weapon, up to 15%. Its extra stack per auto attack is not included.
 - **Morrison** also fires a shell worth 10% of the target's current HP.
 
 ### When enemies fall

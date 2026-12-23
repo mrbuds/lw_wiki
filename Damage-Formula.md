@@ -77,6 +77,7 @@ tick = (x × A)² / (x × A + 2.5 × D) × coefficient of the hit × bonuses
 | Radiation (Fiona) | 5% (**expected**) | every second | 20 s | 10 max |
 
 - The value is **locked when the stack is applied**. Later buffs don't change it.
+- At the maximum number of stacks, a new one is **refused**: it doesn't replace or refresh an old one. Confirmed for Inductive Current and Burn.
 - Damage over time never crits.
 - McGregor's stacks increase it by **20% each**, up to 5 stacks. They don't increase direct hits.
 - Because the Attack share is small, Defense crushes these effects. They shine against low-Defense targets.

@@ -197,6 +197,7 @@ tick = \frac{(xA)^2}{xA + 2.5\,D} \times c \times B \times T \times C \times M \
 - *n*: McGregor stacks on the target when the stack was applied (0 to 5)
 - The first tick lands 1 s after the stack is applied.
 - No critical, and the value never changes afterwards.
+- When the target already has the maximum number of stacks, the new one is refused.
 
 Compared with the hit that applied it (without critical):
 

@@ -24,6 +24,7 @@ This is an unofficial, fan-made wiki. It is not affiliated with the game's publi
 - [PvP and multi-squad battles](PvP.md)
 - [Season 5: resistance, coffee, Protectors, strongholds](Season-5.md)
 - [Giant Sandworm](Giant-Sandworm.md)
+- [Zombie Boss](Zombie-Boss.md)
 - [Crystal Boss](Crystal-Boss.md)
 - [Code Boss](Code-Boss.md)
 

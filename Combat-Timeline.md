@@ -24,6 +24,7 @@ A normal auto attack hits the **closest living enemy**. When that enemy falls, t
 - A few attacks, such as Tesla's Lightning Chain, are close to instant (0.2 s).
 - Team buffs also travel before they land.
 - A hit already in the air is lost if its target dies first.
+- Skills that fire one shot after another (Kimberly, Morrison) choose each target when that shot leaves.
 - It is also lost if the **shooter** dies before impact. Damage over time already applied keeps ticking.
 
 ## Shields
@@ -40,7 +41,7 @@ A normal auto attack hits the **closest living enemy**. When that enemy falls, t
 | **Disruption** (Schuyler) | Works | Works | Works |
 
 - Disruption cancels the next stat buff the target would receive.
-- Taunt (McGregor) redirects auto attacks, not Tactics.
+- Taunt (McGregor) redirects auto attacks, not Tactics. A hero following Marshall's target ignores it.
 
 ## Combat drone
 
@@ -52,7 +53,7 @@ A normal auto attack hits the **closest living enemy**. When that enemy falls, t
 
 | Mode | Limit |
 |---|---|
-| Season monsters, rallies, Giant Sandworm | 180 s |
+| Season monsters, rallies, Zombie Boss, Giant Sandworm | 180 s |
 | Code Boss | 90 s |
 | Crystal Boss | 30 s |
 | PvP | 90 s (**expected**: the longest PvP fight we saw lasted 68 s) |
