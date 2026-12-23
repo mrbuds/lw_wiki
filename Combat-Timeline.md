@@ -57,13 +57,13 @@ Who shoots whom, when nothing diverts the shot (same slot numbers on both sides)
 | 1,280,000 | | 66 |
 | 1,480,000 | | 106 |
 
-- Shields up to 680,000 (little zombies) and 880,000 (Doom Elites) are confirmed in real battles. Higher ones are **expected**.
+- Shields above 680,000 (little zombies) and 880,000 (Doom Elites) are **expected** values.
 - The Doom Walker at level 260 has the same chip: 880,000 per enemy.
 
 ## End of the battle
 
 - The battle stops **the instant** the last unit of one side falls. Hits still in the air are lost.
-- A double knockout therefore doesn't happen: one side always has a survivor. We never saw one in more than 9,000 battles.
+- A double knockout therefore doesn't happen: one side always has a survivor.
 - An Overlord left alone keeps fighting until it falls.
 
 ## Damage in the battle report
@@ -99,4 +99,4 @@ Who shoots whom, when nothing diverts the shot (same slot numbers on both sides)
 | Season monsters, rallies, Zombie Boss, Giant Sandworm | 180 s |
 | Code Boss | 90 s |
 | Crystal Boss | 30 s |
-| PvP | 90 s (**expected**: the longest PvP fight we saw lasted 68 s) |
+| PvP | 90 s (**expected**) |

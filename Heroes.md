@@ -228,7 +228,7 @@ Durations and values grow too:
 - When several units act at the same instant, she goes **first**. Enemy buffs cast at that moment are already cancelled by her Disruption.
 - EMP Overdrive hits a back-row enemy just before the first Tactics of the battle, so that hero usually **wastes its opening Tactics**.
 - Disruption lasts about as long as her cooldown: back-row heroes regularly lose the first buff they receive.
-- The game says 20% for the stun. Over about 3,400 targets, we counted 15%. Her basic Tactics, before the exclusive weapon, stuns just as often. It never stunned the Overlord.
+- The game says 20% for the stun, but it is about 15%. Her basic Tactics, before the exclusive weapon, stuns just as often. It never stunned the Overlord.
 
 ### Morrison
 *Physical damage. Auto attack every 1 s.*

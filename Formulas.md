@@ -35,7 +35,7 @@ A = r \times \Big[ \big( A_{base}(1 + \Sigma_{\%}) + A_{flat} + (1 + b_{troop})\
 | Σ% | Attack percentages: general, hero type, heroes deployed, rally... |
 | A_flat | Flat Attack, such as gear |
 | T_atk | Troop Attack = capacity × (Attack per troop + research) |
-| b_troop | "Unit Attack Boost". We saw 0.27 to 0.60 depending on the account |
+| b_troop | "Unit Attack Boost". 0.27 to 0.60 depending on the account |
 | L | [Lineup bonus](Types-and-Lineup.md): 0.05, 0.15 or 0.20 |
 | Σup, Σdown | Attack buffs and debuffs gained **during** battle |
 | A_fixed | Flat Attack from the exclusive weapon and the Overlord. **Never multiplied** by lineup or buffs |
@@ -151,7 +151,7 @@ C = \begin{cases}
 \end{cases}
 ```
 
-- *m*: the attacker's bonus that softens the penalty (0.005 to 0.03 on the accounts we saw)
+- *m*: the attacker's bonus that softens the penalty (0.005 to 0.03 depending on the account)
 - *n*: the target's counter resistance
 - *g*: the attacker's "damage when countering" bonus
 
@@ -244,7 +244,7 @@ shot = 14.21 \times \frac{A_d^2}{A_d + 2.5\,D}
 
 - One shot every 9 s, not affected by morale.
 - ×1.25 against Missile units.
-- The 2.17 is a measured average (2.13 to 2.28), and it changes against other monsters.
+- The 2.17 is an average (2.13 to 2.28), and it changes against other monsters.
 
 ## 13. Shields
 
@@ -317,7 +317,7 @@ An enemy Overlord is aimed at as a front-row unit, on the side of slot 3.
 lost = \sum_{units} N_{start} \times \min(\frac{damage\ taken}{HP_{start}},\ 1)
 ```
 
-Damage absorbed by shields is not counted. See [Troop losses](Troop-Losses.md) for its accuracy.
+Damage absorbed by shields is not counted. See [Troop losses](Troop-Losses.md).
 
 ## 16. Season resistance
 
@@ -362,4 +362,4 @@ T = 1 + f + \Sigma_{taken\,up} - \Sigma_{red}
 
 - With no other effect, a favoured hero deals 1.75 ÷ 1.25 = **1.40 times** the damage of another.
 - The boss's Defense is about 20, so A² ÷ (A + 2.5D) is almost equal to A.
-- Morale depends on the number of heroes. On one account: ×2 with five, ×1.89 with four, ×1.48 with three.
+- Morale depends on the number of heroes. For example: ×2 with five, ×1.89 with four, ×1.48 with three.

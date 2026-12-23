@@ -19,7 +19,7 @@ Most season monsters require a certain resistance. What matters is **your resist
 | 60% | ×0.20 | ×6.25 |
 | 50% | ×0.01 | ×9 |
 
-- We checked 85 to 99% and 100% in real battles. Lower ratios are **expected**.
+- Ratios below 85% are **expected** values.
 - **Going above 100% gives nothing.**
 - The step from 99% to 100% is the biggest of all: damage taken is divided by 1,000.
 - At 100%, a fight becomes a damage race. Survival is no longer the problem.
@@ -121,7 +121,7 @@ Purgator's damage reduction is often wasted, because many squads already reach t
 - A hero carries **one tenth** of their usual troop count, rounded up. Each Protector counts as ten troops.
 - At tier 10: 2,689.67 HP, 21 Attack and 4.2 Defense per troop equivalent, against 2,514, 20 and 4 for normal troops.
 - Their morale value is much higher: 7,000 instead of 600 per unit, about +17% for a full squad (**expected**).
-- Protector Field: +1% per level above 10, up to +20% at level 30. We confirmed the Attack part. In the one battle we could check, the HP part did not show up.
+- Protector Field: +1% per level above 10, up to +20% at level 30. The Attack part is confirmed. The HP part doesn't seem to apply (**unknown**).
 - "Giant Protector" (750 in your base): +25% Attack.
 - The Overlord doesn't receive these bonuses.
 

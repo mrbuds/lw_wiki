@@ -10,7 +10,7 @@
 ## Survival is everything
 
 Damage comes in at a steady pace, with a peak every Tactics cycle. The score therefore depends mostly on **how long the squad survives**.
-Across 29 real duels, squads lasted between 11 s and 180 s, and only 5 reached the time limit. Damage ranged from 8 million to 2.3 billion.
+Most squads fall before the 180 s limit, some within seconds. Damage ranges from a few million to more than 2 billion.
 
 What helps you last:
 - **Lucius's shields**: over 180 s they can absorb more than the whole squad's HP.

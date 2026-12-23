@@ -9,7 +9,6 @@ troops lost ≈ troops at start × (damage taken / HP at start)
 ```
 
 - A hero who falls loses all of their troops.
-- Over 139 battles, the correlation with real losses is 0.99.
 - For partly damaged squads, the rule overestimates losses by about 12%.
 - In PvP, the share of HP left on a side matches its share of troops left within about 1 point.
 

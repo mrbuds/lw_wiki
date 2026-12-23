@@ -33,5 +33,5 @@ Bonus heroes are listed by the event and may change between seasons.
 
 ## Why scores vary
 
-With the same team, scores moved by about 13% over three days. Almost all of it comes from **the number of critical hits**: 96 criticals out of 204 hits gave 3.7 billion, 121 gave 4.2 billion.
+With the same team, scores can move by about 13%. Almost all of it comes from **the number of critical hits**.
 It is worth using all three attempts.
