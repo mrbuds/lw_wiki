@@ -308,10 +308,12 @@ The target order of a normal auto attack follows from it (ties go to the lowest 
 | 1 | 1, 2, 3, 4, 5 |
 | 2 | 2, 1, 4, 5, 3 |
 | 3 | 1, 2, 3, 4, 5 |
-| 4 | 1, 2, 4, 3, 5 |
+| 4 | 1, 2, 3, 4, 5 |
 | 5 | 2, 1, 5, 4, 3 |
 
-An enemy Overlord is aimed at as a front-row unit, on the side of slot 3.
+Slot 4 is the exception: its shots leave from the center (side 0), but it picks its target as if its side were −2.5.
+
+An enemy Overlord is aimed at as a front-row unit, on the side of slot 3. So once slot 1 has fallen, slot 4 shoots the Overlord before slot 2.
 
 ## 15. Troop losses
 

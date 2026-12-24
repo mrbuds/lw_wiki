@@ -116,6 +116,7 @@ Durations and values grow too:
 - From 3 stars, the Defense bonus covers the whole squad, even without the weapon. The energy damage bonus needs the level 30 weapon.
 - The energy bonus helps Kimberly, Stetmann, DVA, Schuyler and Tesla. Physical heroes get nothing from it.
 - His Overwhelm lasts 1.3 s out of every 2.7 s, so his front-row target loses roughly half of its auto attacks.
+- When several enemies have the same Defense, each Overwhelm picks one of them **at random**. Zombie Invasion bosses all have 0 Defense: the two front ones share it, and so do the three back ones.
 
 ### Marshall
 *Physical damage. Auto attack every 1.25 s.*
@@ -195,7 +196,7 @@ Durations and values grow too:
 | **Pebble Strike!** (weapon 30) | Summons Pebble, see below |
 
 - The −12% on enemy auto attacks **ends when she falls**. It doesn't affect counterattacks.
-- The second strike has a fixed 360%: it doesn't grow with the skill level.
+- The second strike has a fixed 360%: it doesn't grow with the skill level. Its target is drawn **at random** in the back row on every cast.
 - **Pebble** (**expected**, from the skill text): arrives on her second Tactics or when she falls, only once. Enemy auto attacks deal 8% less damage, and one enemy takes 360% and loses 15% Attack for 5 s.
 
 ### Lucius

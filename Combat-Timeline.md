@@ -26,11 +26,11 @@ Who shoots whom, when nothing diverts the shot (same slot numbers on both sides)
 | 1 | 1 | 3 |
 | 2 | 2 | **5** |
 | 3 | 1 | 3 |
-| 4 | **1** | 4 |
+| 4 | **1** | **3** |
 | 5 | 2 | 5 |
 
-- Slot 4 is at equal distance from both front slots: it picks slot 1.
-- Once the front row has fallen, slots 1 and 2 are at equal distance from two back slots. They pick the one on the **outside** (3 or 5), so slot 4 is the least targeted.
+- Slot 4 aims as if it stood behind slot 1: it picks slot 1, then slot 3, never the enemy facing it while slot 3 stands.
+- Once the front row has fallen, slots 1 and 2 are at equal distance from two back slots. They pick the one on the **outside** (3 or 5). No auto attack goes to slot 4 as long as slots 3 and 5 are standing.
 
 ## Flight time
 
