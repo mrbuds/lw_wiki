@@ -36,7 +36,7 @@ Who shoots whom, when nothing diverts the shot (same slot numbers on both sides)
 
 - Projectiles take about 0.9 s to 1.4 s to land, depending on distance and projectile speed.
 - A few attacks, such as Tesla's Lightning Chain, are close to instant (0.2 s).
-- Team buffs also travel before they land.
+- Team buffs also travel before they land. The flight is measured to **one random ally** among those who receive the buff, the caster included, and everyone gets it at that moment: 0 to 0.4 s after launch between heroes.
 - A hit already in the air is lost if its target dies first.
 - Skills that fire one shot after another (Kimberly, Morrison) choose each target when that shot leaves.
 - It is also lost if the **shooter** dies before impact. Damage over time already applied keeps ticking.
@@ -80,6 +80,7 @@ Who shoots whom, when nothing diverts the shot (same slot numbers on both sides)
 | **Disruption** (Schuyler) | Works | Works | Works |
 
 - A stun lasts 2 s. A support Tactics already launched still takes effect: only the moment of launch counts.
+- Schuyler acts first, so when her Tactics and a support Tactics are ready at the same instant, her stun **cancels** that support: no buff, no shield, until the next cooldown.
 - **The missile vehicle in season monster squads stuns almost every time** (over 90% of its Tactics hits). It aims at one unit of your front row, Overlord included, about every 8 to 9 s. The stun starts when the missile lands, a little over 1 s after launch.
 - Disruption cancels the next stat buff the target would receive.
 - Taunt (McGregor) redirects auto attacks, not Tactics. A hero following Marshall's target ignores it.

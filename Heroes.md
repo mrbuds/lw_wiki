@@ -310,7 +310,8 @@ Durations and values grow too:
 | **Spike Armor II** | Front row takes 14% less damage. Squad counterattacks deal 6% more damage |
 | **Armor Break Counter** (weapon 30) | Every 6 squad counterattacks, a 170% shot on the closest enemy, who takes 6% more damage from auto attacks and counterattacks for 4 s |
 
-- Counter Defense lasts 7 s + 0.06 s per skill level. From level 35, it lasts longer than its cooldown and never stops.
+- Counter Defense lasts 7 s + 0.06 s per skill level. From level 35, it lasts longer than its cooldown and practically never stops.
+- If Adam is stunned when Counter Defense is ready, the squad gets no counterattack window until his next cast, 9 s later. An enemy Schuyler can do it on the very first Tactics.
 - Before the level 10 weapon, only Adam, the front row and the Overlord counterattack.
 - Armor Break Counter fires the moment the sixth counterattack is **launched**; the Overlord's counterattacks count too. It flies at half the usual speed, about 2.3 s to the front row, and its 6% starts on impact. The 6% never applies to Tactics.
 - Front-row **Missile** heroes take another 14% less damage during Counter Defense.
