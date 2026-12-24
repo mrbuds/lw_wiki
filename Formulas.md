@@ -40,6 +40,8 @@ A = r \times \Big[ \big( A_{base}(1 + \Sigma_{\%}) + A_{flat} + (1 + b_{troop})\
 | Σup, Σdown | Attack buffs and debuffs gained **during** battle |
 | A_fixed | Flat Attack from the exclusive weapon and the Overlord. **Never multiplied** by lineup or buffs |
 
+- Against monsters, the Attack bonus that applies **inside your own Warzone** is part of Σ%. The bonus for fights outside it isn't.
+
 Two consequences:
 - Percentages of the same group add up. +10% and +20% give +30%, not +32%.
 - Lineup and battle buffs share one bracket. With L = 0.20, Marshall's +18% is really 1.38 ÷ 1.20 = **+15%**.
