@@ -101,6 +101,7 @@ A stronghold has guards, then a boss made of many identical armies.
 | 9 | 22,600 | 27,500 | 25 |
 | 10 | 28,500 | **39,900** | 25 |
 
+- The level 6 boss is missing from the game's own data.
 - The level 10 boss needs far more than the 29,250 maximum, so everyone fights it at about **73%** at best. Several rallies will be needed.
 - What counts is the **share of the boss you destroy**, not whether your squad survives.
 - A squad that beats one army should continue to the next with its survivors. A teammate can finish an army you damaged.
