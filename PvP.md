@@ -38,6 +38,10 @@ In both formats, the game saves your formation but **not your gear**. Moving gea
 - If the same side holds both buildings, its squads hit harder and take less. If each side holds one, your heroes can get both effects, and they cancel out.
 - A squad defending a building can get **+5% damage**, in Desert Storm and in Winter Storm. It adds up with the other damage bonuses. **Expected:** this applies only once its side has captured the building.
 
+## Attacking or reinforcing a base
+
+- The base owner's squads use the "hero Attack and Defense when defending the city" bonuses. An **ally reinforcing the base doesn't**: they use a separate garrison bonus, the same one as when defending a Desert Storm or Winter Storm building.
+
 ## Common traps
 
 - **Displayed power is not battle strength.** Counters, reduction caps and morale aren't visible in it.
