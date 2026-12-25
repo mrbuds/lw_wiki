@@ -42,6 +42,14 @@ Everything here was checked in real battles. A skill's main description ignores 
 | Williams | Blast Shell, before the weapon | Hits "within a small radius" | **One** enemy only |
 | Stetmann | Orb Lightning, before the weapon | Hits enemies it passes through | **One** enemy only |
 
+## Wrong damage type
+
+| Hero | Skill | 🎮 The game says | ✅ In battle |
+|---|---|---|---|
+| Monica | Her Tactics | Physical damage | **Energy** damage. Murphy's Ironclad Barrier doesn't reduce it. Her auto attack is physical, as written |
+
+Monica is in the Tank squads of the small season 5 zombies.
+
 ## What the game doesn't tell you
 
 | Hero | Hidden effect |
