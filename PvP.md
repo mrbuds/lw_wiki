@@ -32,6 +32,12 @@ A squad that loses can still be useful: every troop it kills weakens the winner 
 
 In both formats, the game saves your formation but **not your gear**. Moving gear to another hero also changes your arena defense.
 
+## Desert Storm and Winter Storm
+
+- One Desert Storm building gives your heroes **+15%** base Attack and Defense. Another gives enemy heroes **-15%**. These percentages add up with your other base Attack and Defense bonuses, so each one changes damage by only about 3%.
+- If the same side holds both buildings, its squads hit harder and take less. If each side holds one, your heroes can get both effects, and they cancel out.
+- A squad defending a building can get **+5% damage**, in Desert Storm and in Winter Storm. It adds up with the other damage bonuses. **Expected:** this applies only once its side has captured the building.
+
 ## Common traps
 
 - **Displayed power is not battle strength.** Counters, reduction caps and morale aren't visible in it.
@@ -41,4 +47,3 @@ In both formats, the game saves your formation but **not your gear**. Moving gea
 ## Still unknown
 
 - A gap of 0.5 to 2% on hits in personal convoy battles.
-- About 5% on the defender's hits in Winter Storm building battles.
