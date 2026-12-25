@@ -52,3 +52,9 @@ Anything without a label is confirmed.
 3. All damage reductions of the same family add up, and stop at 75%. Stacking more is wasted.
 4. In season, reaching 100% of a monster's resistance is worth far more than any gear upgrade.
 5. Damage over time is not a percentage of the hit: Defense weighs much more heavily on it.
+
+## Try it on your own battles
+
+[**LastWarSim**](https://mrbuds.github.io/LastWarSim/) is a free PvE battle simulator that uses these mechanics. It suggests your best teams against the Code Bosses, the Giant Sandworm, the Crystal Boss, the Zombie Boss and season 5 enemies.
+
+It runs entirely in your browser: your battle reports from the PC version of the game are read on your device, and nothing is sent.
