@@ -197,7 +197,7 @@ Durations and values grow too:
 
 - The −12% on enemy auto attacks **ends when she falls**. It doesn't affect counterattacks, or the [damage over time](Damage-Formula.md#damage-over-time) left by an auto attack.
 - The second strike has a fixed 360%: it doesn't grow with the skill level. Its target is drawn **at random** in the back row on every cast.
-- **Pebble** (**expected**, from the skill text): arrives on her second Tactics or when she falls, only once. Enemy auto attacks deal 8% less damage, and one enemy takes 360% and loses 15% Attack for 5 s.
+- **Pebble**: arrives on her second Tactics, only once (**expected**: also when she falls, if that comes first). Enemy auto attacks deal 8% less damage for the rest of the fight. The enemy with the **highest Attack** takes 360% and loses 15% Attack for 5 s. A boss's Carlie calls Pebble at the very start of the fight.
 
 ### Lucius
 *Physical damage. Auto attack every 1 s.*

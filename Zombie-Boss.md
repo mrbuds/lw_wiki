@@ -25,6 +25,13 @@
 - **Tesla** and **Schuyler** aim their Tactics at your **back row** first.
 - **Kimberly** fires at random targets, front and back alike.
 
+## Bosses with upgraded skills
+
+Some event Zombie Bosses bring other heroes than the five units above, often all of the same type.
+
+- They have no Overlord, but their heroes use the **upgraded skills (II)** and the **exclusive weapon effects**, like a player's squad.
+- **Swift** applies Burn, and **Carlie** calls Pebble at the very start: your hero with the highest Attack takes the hit and loses 15% Attack for 5 s.
+
 ## Good to know
 
 - The end of the fight matters: once few units are left, skills that hit *all* enemies lose most of their value, while [random multi-hit skills](Skill-Scaling.md#when-enemies-fall) keep theirs.
