@@ -42,6 +42,13 @@ In both formats, the game saves your formation but **not your gear**. Moving gea
 ## Attacking or reinforcing a base
 
 - The base owner's squads use the "hero Attack and Defense when defending the city" bonuses. An **ally reinforcing the base doesn't**: they use a separate garrison bonus, the same one as when defending a Desert Storm or Winter Storm building.
+- **War Fever** counts for both sides in ordinary base attacks: +5% base Attack, and +6% in the sum of damage bonuses.
+- The Attack bonus for fights **outside your Warzone** counts there too. The exact condition for using the "inside your Warzone" bonus instead is unknown.
+- Rally members also get their rally Attack and Defense bonus. It does nothing in a solo attack.
+
+## Trucks
+
+- Attacking and defending a truck each have their own bonus. It adds to base Attack **and** base Defense.
 
 ## Common traps
 
@@ -51,4 +58,4 @@ In both formats, the game saves your formation but **not your gear**. Moving gea
 
 ## Still unknown
 
-- A gap of 0.5 to 2% on hits in personal convoy battles.
+- A gap of about 1% on the attacker's hits in alliance train battles.

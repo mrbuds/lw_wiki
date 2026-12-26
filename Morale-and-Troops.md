@@ -10,7 +10,9 @@ R = your morale / enemy morale
 - Your damage is multiplied by R, **limited between 1 and 2**.
 - Lower morale never weakens your own hits. Instead, the enemy's hits get stronger by the same rule.
 - The Overlord's troops count towards morale.
-- Against monsters, the morale bonus from tactics cards is **personal**: each hero hits with the bonus on their own sheet, and the Overlord gets nothing from it. With m = other morale bonuses and c = the card bonus, a hero's R is multiplied by (1 + m + c) ÷ (1 + m), before the limit of 2.
+- The morale bonus from tactics cards is **personal**: each unit hits with the bonus on its own sheet. The Overlord often has a smaller one, or none. With m = other morale bonuses and c = the card bonus, a hero's R is multiplied by (1 + m + c) ÷ (1 + m), before the limit of 2.
+- In PvP, the **target's** own card works the other way: R is divided by the same factor computed for the target. So a morale card also reduces the damage its owner takes.
+- Some cards raise morale after each PvP win on the world map, until the squad goes home. That can make up for part of the troops lost.
 - Above twice the enemy's morale, extra morale is wasted.
 
 ### Troop values
