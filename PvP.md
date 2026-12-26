@@ -43,12 +43,39 @@ In both formats, the game saves your formation but **not your gear**. Moving gea
 
 - The base owner's squads use the "hero Attack and Defense when defending the city" bonuses. An **ally reinforcing the base doesn't**: they use a separate garrison bonus, the same one as when defending a Desert Storm or Winter Storm building.
 - **War Fever** counts for both sides in ordinary base attacks: +5% base Attack, and +6% in the sum of damage bonuses.
-- The Attack bonus for fights **outside your Warzone** counts there too. The exact condition for using the "inside your Warzone" bonus instead is unknown.
+- Each player also uses one of two Warlord Attack bonuses, depending on **where their own base stands**: the "inside your Warzone" bonus if it is in their home Warzone, the "outside your Warzone" bonus if it has moved to another one. They never add up. In a cross-server fight, the two sides can use different ones.
+- The Warlord garrison bonus (up to **+5%** Attack, Defense and HP for the squads reinforcing an ally's base) isn't always active. **Unknown:** what turns it off. **Expected:** it needs more than one squad in the garrison.
 - Rally members also get their rally Attack and Defense bonus. It does nothing in a solo attack.
 
 ## Trucks
 
 - Attacking and defending a truck each have their own bonus. It adds to base Attack **and** base Defense.
+
+## Alliance trains
+
+- Neither side gets its arena bonus. The attacker uses the "attacking" bonuses, the defender the "defending" ones.
+- **Expected:** the Warlord train protection bonus helps the defender only, once in base Attack and **twice** in base Defense. At rank 5, that is +5% Attack and +10% Defense.
+
+## Which Warlord bonuses count where
+
+Most of these skills have five ranks. Values are for rank 1 to rank 5.
+
+| Bonus | Value | Where it counts |
+|---|---|---|
+| Tank, Missile or Aircraft coordination (I and II) | 2% to 10% each: Attack, Defense, HP | Everywhere |
+| Morale | 2% to 10% | Everywhere |
+| Damage reduction | 1% to 5% | Everywhere |
+| Lower chance of taking a critical hit | 1% to 5% | Everywhere |
+| Less critical damage taken | 2% to 10% | Everywhere |
+| Holding the base | 1% to 5%: Attack, Defense, HP | Defending your own base |
+| Striking a base (I and II) | 1% to 5% each: Attack, Defense, HP | Attacking a base |
+| Garrison boost | 1% to 5%: Attack, Defense, HP | Reinforcing an ally's base |
+| Inside / outside your Warzone | 1% to 5% Attack | Base attacks, one or the other |
+| Battlefield warrior (I and II) | 1% to 5% Attack, 1% to 5% damage | Desert Storm and Winter Storm |
+| Arena expert | 1% to 5% Attack | Arena only |
+| Train protection | 1% to 5% | Defending a truck or a train |
+
+Several other Warlord skills only change **troop losses** after the battle, not damage: tactical garrison, rally guard, rally vanguard and mobile medical support.
 
 ## Common traps
 
@@ -58,4 +85,5 @@ In both formats, the game saves your formation but **not your gear**. Moving gea
 
 ## Still unknown
 
-- A gap of about 1% on the attacker's hits in alliance train battles.
+- Whether the season 6 Warlord bonuses for fighting on your own or enemy faction territory work as described.
+- How the tactics cards that raise damage or lower damage taken on counters add up in PvP.
