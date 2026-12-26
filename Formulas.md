@@ -276,6 +276,8 @@ Ranks 70, 110 and the last one are confirmed against monsters. The others are **
 
 Lucius's skill text rounds 2.5% up to 3%.
 
+The shield from his auto attacks takes 0 to 0.4 s to reach the ally. Its 3 s start when it arrives.
+
 HP you must remove to kill a unit, through its reductions:
 
 ```math

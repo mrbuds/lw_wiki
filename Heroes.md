@@ -49,7 +49,7 @@ Three things can redirect an **auto attack**, never a Tactics: McGregor's taunt,
 | **Overwhelm** | Williams | No auto attack. Tactics and counterattacks still work |
 | **Disruption** | Schuyler | The next stat buff received is cancelled, then Disruption disappears |
 | **Taunt** | McGregor | Auto attacks go to McGregor. Tactics don't care |
-| **Mitigation** | Murphy | Cuts the next auto attack received, then one stack is lost. 3 stacks max. Never reduces a Tactics or a counterattack |
+| **Mitigation** | Murphy | Cuts the next auto attack received, then one stack is lost. 3 stacks max. Never reduces a Tactics or a counterattack. It takes 0 to 0.9 s to reach the ally: a hit that lands before isn't reduced |
 | **Fury** | McGregor | +20% damage *over time* taken and −2.5% Attack per stack, 5 max, until the end of battle |
 | **Weakness Detection** | Marshall | +1% chance to be crit and +2% critical damage taken per stack, until the end of battle |
 | **Inductive Current, Burn, Radiation** | Tesla, Swift, Fiona | [Damage over time](Damage-Formula.md#damage-over-time) |
