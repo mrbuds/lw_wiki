@@ -93,6 +93,8 @@ Who shoots whom, when nothing diverts the shot (same slot numbers on both sides)
 - Its shots land before any skill cast at the same moment. If the drone kills an enemy at 9 s, a Tactics skill fired at 9 s picks another target and isn't wasted.
 - Its shot also makes the targets take **25% more damage for 4 s** (less for a drone below level 110, see [Drone](Formulas.md#12-drone)).
 - Chips with no cooldown of their own trigger with each drone shot.
+- The shield chip's second effect (the whole squad takes less damage) is cast at 9 s, but takes **0 to 0.47 s** to arrive, at random. The enemy drone's first shot usually lands before it, so it isn't reduced.
+- The shield itself also arrives 0.19 to 0.47 s after the start of the battle.
 
 ## Battle duration
 
