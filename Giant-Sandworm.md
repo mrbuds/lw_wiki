@@ -28,5 +28,5 @@ Its stats are **expected** to be identical from level 130 to 200.
 ## Good to know
 
 - The worm's Schuyler and Tesla aim at your **back row** with their Tactics.
-- The drone deals 25% more damage to the worm's Missile heroes.
+- The drone deals 20% less damage to the worm's Aircraft heroes.
 - A damage-only team can lose to a tougher one that deals less per second but lasts twice as long.

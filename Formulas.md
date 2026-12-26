@@ -237,16 +237,34 @@ c = (c_0 + 0.0225 \times level) \times \begin{cases} 1.75 & \text{against a mons
 
 ## 12. Drone
 
-Against the Giant Sandworm:
-
 ```math
-shot = 14.21 \times \frac{A_d^2}{A_d + 2.5\,D}
-\qquad A_d \approx 2.17 \times (\text{Attack the drone gives each hero})
+shot = K \times (1 + \Sigma_{drone}) \times \frac{A_d^2}{A_d + 2.5\,D}
 ```
 
-- One shot every 9 s, not affected by morale.
-- ×1.25 against Missile units.
-- The 2.17 is an average (2.13 to 2.28), and it changes against other monsters.
+```math
+A_d = A_{sheet}\,(1 + \Sigma_{attack}) + G + (G - P)\,(1 + b)
+```
+
+- *G*: Attack the drone gives each hero.
+- *P*: the part of *G* that comes from the drone's components.
+- *b*: extra bonus of the highest ranks, 0 before.
+- *Σdrone*: the "drone damage" bonus.
+- The target's damage reductions apply as usual. The shot can't be a critical and isn't affected by morale.
+- ×0.8 against Aircraft units.
+
+The multiplier *K* and the mark left on the targets depend on the drone's rank:
+
+| Drone level | K against monsters | K against players | Targets take more damage |
+|---|---|---|---|
+| Below 30 | 5.33 | 3.55 | No |
+| 30 | 5.36 | 3.57 | +20% for 3 s |
+| 50 | 8.57 | 4.28 | +20% for 3 s |
+| 70 | 9.59 | 4.80 | +25% for 3 s |
+| 90 | 13.99 | 5.59 | +25% for 3 s |
+| 110 | 14.21 | 5.68 | +25% for 4 s |
+| Last two ranks | 19.49 | 6.50 | +25% for 4 s |
+
+Ranks 70, 110 and the last one are confirmed against monsters. The others are **Expected**, from the game's data.
 
 ## 13. Shields
 
