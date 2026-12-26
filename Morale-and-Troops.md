@@ -31,6 +31,8 @@ R = your morale / enemy morale
 
 Values are per troop, before research.
 
+A hero carrying two tiers counts each troop at its own tier's value. A few low-tier troops filling a squad lower its morale.
+
 ## Incomplete squads
 
 Let **r** = troops sent ÷ squad capacity. Both your Attack **and** your Defense are multiplied by r *before* the damage formula. This is separate from morale, which also drops.
