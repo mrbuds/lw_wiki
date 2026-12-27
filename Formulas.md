@@ -113,6 +113,7 @@ B = 1 + \Sigma_{general} + \Sigma_{physical\,or\,energy} + \Sigma_{hero\,type} +
 
 - All of them add up, so each new bonus is worth less than the last.
 - In PvP, "against monsters" bonuses are removed.
+- **B never goes below 1.** "Damage dealt reduced" effects, like Carlie's, only cancel damage bonuses: a unit without any bonus isn't weakened at all.
 
 Real gain of a new bonus *x* when you already have B:
 
