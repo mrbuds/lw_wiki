@@ -5,7 +5,7 @@ The [damage formula](Damage-Formula.md) is the same as against monsters, with a 
 ## What changes in PvP
 
 - **Doesn't count:** every bonus "against monsters", including damage reduction from monsters.
-- **Exception, hero trials** (preset squads of lent heroes): there, your heroes' damage reduction **from monsters does count**, as if the enemy heroes were monsters.
+- **Exception, hero trials** (preset squads of lent heroes): there, your heroes' bonuses **against monsters do count** (damage reduction from monsters and damage to monsters), as if the enemy heroes were monsters. This includes those given during the battle, such as Elsa's Armor Boost.
 - Computer-controlled bases that look like a player's base follow this rule too: "against monsters" bonuses do nothing there.
 - **Attacking and defending use different bonuses.** Some Attack and Defense bonuses only work when you attack, others only when you defend. The same squad is not equally strong in both roles.
 - Rally bonuses only work in rallies.

@@ -337,6 +337,8 @@ Durations and values grow too:
 - Counter Defense lasts 7 s + 0.06 s per skill level. From level 35, it lasts longer than its cooldown and practically never stops.
 - If Adam is stunned when Counter Defense is ready, the squad gets no counterattack window until his next cast, 9 s later. An enemy Schuyler can do it on the very first Tactics.
 - Before the level 10 weapon, only Adam, the front row and the Overlord counterattack.
+- Before the level 10 weapon, with Counter Defense at 4★ or 5★, Adam gets the state twice: once for himself and once with the front row. **In the front row he can answer the same hit twice**, and each state has its own 1 s wait. In the back row he only has one.
+- A counterattack deals 70% of an auto attack, 85% from 2★ on Counter Defense and 100% at 5★.
 - Armor Break Counter fires the moment the sixth counterattack is **launched**; the Overlord's counterattacks count too. It flies at half the usual speed, about 2.3 s to the front row, and its 6% starts on impact. The 6% never applies to Tactics.
 - Front-row **Missile** heroes take another 14% less damage during Counter Defense.
 
