@@ -61,6 +61,8 @@ A stun or an Overwhelm doesn't delay the shots that follow: the attacks missed a
 
 Stars don't only raise numbers: some change who a Tactics reaches. These bonuses come from the stars, **not from the exclusive weapon**.
 
+Heroes upgraded from SSR to UR (Mason, Violet, Scarlett, Sarah, Venom…) start at **3★** as UR: their UR versions have no 0–2★ stage.
+
 | Hero | Tactics | 0–1★ | 2★ | 3★ | 4★ | 5★ |
 |---|---|---|---|---|---|---|
 | **Murphy** | Ironclad Barrier protects | Front row | Front row | Front row | **Whole squad** | Whole squad |
