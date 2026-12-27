@@ -414,4 +414,4 @@ T = 1 + f + \Sigma_{taken\,up} - \Sigma_{red}
 - The "+50%" shown in the game is the difference between the two. With the boss's own damage reduction (about 6%), a favoured hero really deals about **1.42 times** the damage of another.
 - The boss has far more soldiers than any squad, so your morale multiplier stays at **×1**.
 - The boss's hits are negligible: only damage counts.
-- Verified on Shadow Fighter (favours Tank). **Expected** for the other two bosses.
+- Shadow Fighter favours Tank and Shadow Guard favours Aircraft. Shadow Colossus should favour Missile Vehicle (**Expected**).
