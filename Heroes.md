@@ -342,7 +342,8 @@ Durations and values grow too:
 
 - **Radiation**: damage every second for 20 s, 10 stacks max. Unlike Tesla's and Swift's effects, the limit doesn't depend on the number of Missile heroes.
 - Removing 2 buffs is a total for all enemies, not 2 each. Only buffs applied **by heroes** count.
-- The removal comes 0.7 s after the cast. The most recent buffs usually go first (**expected**).
+- The removal comes 0.7 s after the cast, one stack at a time.
+- She first removes what protects **against physical damage**: Murphy's Ironclad Barrier, Williams' Iron Will, Defense bonuses. Attack, speed and critical buffs come next. Protection against energy damage goes last, if at all (**expected**).
 - **DoT Exploitation** counts the stacks of all standing enemies together, whoever applied them: Inductive Current, Burn and Radiation.
 - Her Tactics hits everyone, so it loses value as enemies fall.
 
@@ -368,7 +369,11 @@ Awakening adds one skill to a hero. The values below are for the highest awakeni
 
 ### Kimberly: Priceless Resolve
 
-**Unknown**: not checked in battle yet.
+- Once per battle, 15 s after the start.
+- She fires **10 rockets, plus 4 per Energy Amplification stack** (3 per stack below the highest awakening level), each on a random enemy. The first one leaves at once, the others follow 0.47 s later, 20 ms apart.
+- Each rocket deals 194.8% of Attack, +1.25% per skill level, and can be critical on its own.
+- For the first 20 s, she also gets +10% critical rate, −10% Defense, and **2 more Energy Amplification stacks** than her usual limit. This breaks the maximum number of rockets written in the text [⚠](Game-Text-Errors.md).
+- Stacks come from critical auto attacks, so critical rate decides how strong the barrage is.
 
 ---
 

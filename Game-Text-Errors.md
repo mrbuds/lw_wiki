@@ -26,6 +26,7 @@ Everything here was checked in real battles. A skill's main description ignores 
 | Lucius | Lightning Triple Strike II, Knight's Spirit II | Shields worth 3% of his max HP | **2.5%** |
 | McGregor | Indomitable Force | Attack reduced for 8 s | **6 s**. Only the taunt lasts 8 s |
 | DVA | Storm Surge | Lasts 4 s | **5 s** |
+| Kimberly | Priceless Resolve, below the highest awakening level | Up to 25 rockets | **More than 25**: 28 with 6 stacks |
 | Schuyler | Plasma Blast | 20% chance to stun | **About 15%** (basic and improved versions) |
 | Overlord | Brutal Roar, 3 stars | Critical rate drain +1% | Enemies take **+1% critical damage** instead |
 | Overlord | Brutal Roar, 5 stars | Enemies take +1% critical damage | Base critical rate drain goes **from 2% to 4%** |
