@@ -6,7 +6,7 @@ Every value grows in a straight line with the skill level:
 value = base + gain \times level
 ```
 
-These are the versions with a level 10+ exclusive weapon. Coefficients are multiples of Attack: 4.747 means 474.7%.
+These are the versions with a level 10+ exclusive weapon (for Sarah, the 5-star version up to level 30). Coefficients are multiples of Attack: 4.747 means 474.7%.
 
 ## Auto attacks
 
@@ -22,13 +22,14 @@ These are the versions with a level 10+ exclusive weapon. Coefficients are multi
 | Lucius | 1.5392 | 0.0518 | 3.093 | 3.611 | 1 s | 3.61 |
 | Morrison | 1.5392 | 0.0518 | 3.093 | 3.611 | 1 s | 3.61 |
 | Schuyler | 1.5392 | 0.0518 | 3.093 | 3.611 | 1 s | 3.61 |
+| Sarah | 1.3875 | 0.0481 | 2.831 | – | 1 s | 2.83 at level 30 |
 | Tesla | 2.0831 | 0.0666 | 4.081 | 4.747 | 1.35 s | 3.52 |
 | Swift | 2.0868 | 0.0666 | 4.085 | 4.751 | 1.35 s | 3.52 |
 | McGregor | 2.0831 | 0.0666 | 4.081 | 4.747 | 1.35 s | 3.52 |
 | Adam | 1.5392 | 0.0518 | 3.093 | 3.611 | 1 s | 3.61 |
 | Fiona | 2.0831 | 0.0666 | 4.081 | 4.747 | 1.35 s | 3.52 |
 
-"Per second" is the coefficient divided by the interval, for one target and before any bonus. **At level 40, every hero lands close to 3.5 per second.** The real difference between heroes comes from Tactics, buffs and bonuses.
+"Per second" is the coefficient divided by the interval, for one target and before any bonus. **At level 40, every hero with an exclusive weapon lands close to 3.5 per second.** The real difference between heroes comes from Tactics, buffs and bonuses.
 
 ## Damaging Tactics
 
@@ -42,6 +43,7 @@ These are the versions with a level 10+ exclusive weapon. Coefficients are multi
 | Tesla | 5.7202 | 0.1850 | 11.270 | 13.120 | 3, back row first | 39.4 |
 | Schuyler | 4.5892 | 0.1562 | 9.275 | 10.837 | 3, back row first | 32.5 |
 | Swift | 4.6354 | 0.1100 | 7.935 | 9.035 | 3 random | 27.1 |
+| Sarah | 1.8436 | 0.0396 | 3.032 | – | all enemies | 15.2 at level 30 |
 | Carlie | 1.1066 | 0.0242 | 1.833 | 2.075 | all enemies | 14.0 |
 
 "Total" assumes five living enemies and no critical hits.
@@ -76,6 +78,8 @@ Skills that hit *all* enemies lose damage as enemies fall. Skills with a fixed n
 | Marshall | Damage taken by your highest-Attack ally | 0.09 + 0.001 × level | 13% |
 | Carlie | Own energy damage taken | 0.28 + 0.004 × level | 44% |
 | Carlie | Enemy energy damage dealt (5 s) | 0.105 + 0.0015 × level | 16.5% |
+| Sarah | Aircraft heroes' Attack (10 s) | 0.12 + 0.001 × level | 15% at level 30 |
+| Sarah | Back-row Aircraft damage against monsters | 0.21 + 0.0015 × level | 25.5% at level 30 |
 | Lucius | Front row damage taken | 0.10 + 0.001 × level | 14% |
 | Lucius | Team energy damage taken (8 s) | 0.10 + 0.0033 × level | 23.2% |
 | Adam | Front row damage taken | 0.10 + 0.001 × level | 14% |
@@ -93,6 +97,7 @@ uptime = \frac{duration}{cooldown}
 | Williams, Defense | 10 s | 9.09 s | 100% |
 | Adam, counterattacks | 9.4 s | 9.09 s | 100% |
 | Lucius, energy reduction | 8 s | 9.09 s | 88% |
+| Sarah, Attack | 10 s | 9.09 s | 100% |
 | Marshall, Attack | 8 s | 8.45 s | 95% |
 
 Cooldowns include Super Sensing's +10%, and Marshall's own +32%. Uptime starts after the first cast.

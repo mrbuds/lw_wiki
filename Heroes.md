@@ -1,10 +1,10 @@
 # Hero mechanics
 
-How the skills of 15 heroes really behave in battle.
+How the skills of 16 heroes really behave in battle.
 
 > **⚠ marks a skill whose in-game text is wrong.** This page gives the real behaviour. The full list is in [When the game text is wrong](Game-Text-Errors.md).
 
-Percentages are for 5-star heroes with level 40 skills and a level 30 exclusive weapon, unless noted. For other levels, see [Skill scaling](Skill-Scaling.md). For fewer stars, see [What stars change](#what-stars-change).
+Percentages are for 5-star heroes with level 40 skills and a level 30 exclusive weapon, unless noted. For other levels, see [Skill scaling](Skill-Scaling.md). Sarah's are for level 30 skills. For fewer stars, see [What stars change](#what-stars-change).
 
 **Contents:** [Rules for every hero](#rules-for-every-hero) · [Who aims at whom](#who-aims-at-whom) · [Status effects](#status-effects) · [What stars change](#what-stars-change) · [Tank](#tank) · [Aircraft](#aircraft) · [Missile](#missile) · [Awakened heroes](#awakened-heroes) · [Exclusive weapons](#exclusive-weapon-milestones)
 
@@ -33,6 +33,7 @@ Percentages are for 5-star heroes with level 40 skills and a level 30 exclusive 
 | Lucius | **Random front-row** enemy | Buffs only |
 | Schuyler | Closest enemy | 3 enemies, back row first |
 | Morrison | Closest enemy | 20 shots, front row favoured |
+| Sarah | Closest enemy | All enemies |
 | Tesla | Closest enemy | 3 enemies, back row first |
 | Swift | **Lowest HP percentage** | 3 random enemies |
 | McGregor | **Random front-row** enemy | Taunts 4 enemies, back row first |
@@ -253,6 +254,19 @@ Durations and values grow too:
 - Devastation Shells aim at the enemy with the **highest current HP**. They use *current* HP, so they are strongest early and never finish a target.
 - **Devastation Shells have a ceiling**: 150% of his current Attack for the 3% shell, 450% for the 10% shell. Against very large HP pools, only his Attack matters.
 - Devastation Shells ignore Defense, damage reductions, morale and criticals.
+
+### Sarah
+*Physical damage. Auto attack every 1 s. Values for her UR version, at 5 stars and level 30.*
+
+| Skill | Effect |
+|---|---|
+| **Phantom Shot** | 283.1% |
+| **Airspace Supremacy** (Tactics) | 303.2% on all enemies, and +15% Attack for all your Aircraft heroes for 10 s [⚠](Game-Text-Errors.md) |
+| **Falcon Strike** | +25.5% damage against monsters for your back-row Aircraft heroes |
+
+- Her Attack buff lasts longer than her cooldown (9.09 s), so after her first Tactics it **never drops**. She gets it too.
+- The buff only counts Aircraft heroes: a mixed squad wastes part of it.
+- To get Falcon Strike herself, she must stand in the back row. It does nothing [in PvP](PvP.md#what-changes-in-pvp) or against the [Crystal Boss](Crystal-Boss.md).
 
 ---
 
