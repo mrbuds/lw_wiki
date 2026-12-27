@@ -6,7 +6,7 @@ How the skills of 15 heroes really behave in battle.
 
 Percentages are for 5-star heroes with level 40 skills and a level 30 exclusive weapon, unless noted. For other levels, see [Skill scaling](Skill-Scaling.md). For fewer stars, see [What stars change](#what-stars-change).
 
-**Contents:** [Rules for every hero](#rules-for-every-hero) · [Who aims at whom](#who-aims-at-whom) · [Status effects](#status-effects) · [What stars change](#what-stars-change) · [Tank](#tank) · [Aircraft](#aircraft) · [Missile](#missile) · [Exclusive weapons](#exclusive-weapon-milestones)
+**Contents:** [Rules for every hero](#rules-for-every-hero) · [Who aims at whom](#who-aims-at-whom) · [Status effects](#status-effects) · [What stars change](#what-stars-change) · [Tank](#tank) · [Aircraft](#aircraft) · [Missile](#missile) · [Awakened heroes](#awakened-heroes) · [Exclusive weapons](#exclusive-weapon-milestones)
 
 ## Rules for every hero
 
@@ -160,10 +160,11 @@ Durations and values grow too:
 | **EM Charge** | Every 3 auto attacks, 120% on 3 back-row enemies, plus 100% of Attack against shields |
 | **Lightning Rush** (Tactics) | **5** shots of 805.9% on random enemies |
 | **Critical Charge** | +32% critical rate |
-| **Tesla Barrier** (weapon 30) | When fully charged, blocks 1 control effect for 3 s |
+| **Tesla Barrier** (weapon 30) | Every 3 auto attacks, a 3 s barrier that blocks 1 control effect |
 
 - With five enemies alive, each one is hit once. With fewer enemies, all 5 shots still leave and some targets are hit several times.
-- The "shield damage" part only exists if the target has a shield. It never touches HP.
+- The "shield damage" part only exists if the target has a shield. It never touches HP. It lands just before the hit, is worth exactly 100% of his Attack, and ignores Defense, damage reductions and criticals.
+- **EM Charge** leaves together with the third auto attack.
 
 ---
 
@@ -249,6 +250,8 @@ Durations and values grow too:
 - The text says "random enemy", but the barrage **favours the front row**: with everyone alive, about one shot in three goes to the back row.
 - Each shot picks its target when it leaves.
 - Devastation Shells aim at the enemy with the **highest current HP**. They use *current* HP, so they are strongest early and never finish a target.
+- **Devastation Shells have a ceiling**: 150% of his current Attack for the 3% shell, 450% for the 10% shell. Against very large HP pools, only his Attack matters.
+- Devastation Shells ignore Defense, damage reductions, morale and criticals.
 
 ---
 
@@ -335,10 +338,37 @@ Durations and values grow too:
 | **Double Trajectory II** | 474.7% and 1 Radiation stack |
 | **Atomic Blast II** (Tactics) | 836.6% on all enemies. Removes 2 hero buffs in total |
 | **Ballistic Boost** | +32% physical damage |
+| **DoT Exploitation** (weapon 30) | Atomic Blast II removes 1 more buff per 20 stacks of damage over time on the enemies, up to 5 more |
 
 - **Radiation**: damage every second for 20 s, 10 stacks max. Unlike Tesla's and Swift's effects, the limit doesn't depend on the number of Missile heroes.
 - Removing 2 buffs is a total for all enemies, not 2 each. Only buffs applied **by heroes** count.
+- The removal comes 0.7 s after the cast. The most recent buffs usually go first (**expected**).
+- **DoT Exploitation** counts the stacks of all standing enemies together, whoever applied them: Inductive Current, Burn and Radiation.
 - Her Tactics hits everyone, so it loses value as enemies fall.
+
+---
+
+## Awakened heroes
+
+Awakening adds one skill to a hero. The values below are for the highest awakening level.
+
+### Tesla: Vortex Resonance
+
+- One lightning bolt per battle, 15 s after the start (13.6 s with Super Sensing).
+- It hits the closest enemy, then bounces to another random enemy, **7 hits** in total. It never hits the same enemy twice in a row, but it can come back later.
+- Each hit deals 855.6% of Attack, +5.35% per skill level, can be critical on its own, and adds 2 stacks of Inductive Current.
+- The bolt keeps bouncing even if its target falls before it lands. With **a single enemy left it stops**: that enemy takes one hit, with no bounce.
+
+### DVA: Starred Ace
+
+- Once per battle, 13 s after the start (11.8 s with Super Sensing), DVA takes off for **5 s**.
+- **Ace Boost**: +30% attack speed and +5% Attack **per Aircraft hero** in the squad, herself included, 5 at most.
+- During the flight, each auto attack also fires a missile: 368.9% of Attack, +2.36% per skill level, on a random back-row enemy, or front row once the back row is empty.
+- With 5 Aircraft heroes she fires 2.5 times faster. The boost is worth far less in a mixed squad.
+
+### Kimberly: Priceless Resolve
+
+**Unknown**: not checked in battle yet.
 
 ---
 

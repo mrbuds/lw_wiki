@@ -22,7 +22,7 @@ This is an unofficial, fan-made wiki. It is not affiliated with the game's publi
 - [Troop types, counters and lineup bonus](Types-and-Lineup.md)
 
 **Units**
-- [Hero mechanics](Heroes.md)
+- [Hero mechanics](Heroes.md), [awakened heroes](Heroes.md#awakened-heroes) included
 - [**When the game text is wrong**](Game-Text-Errors.md): what the skills say, and what they really do
 - [Skill scaling](Skill-Scaling.md): coefficients per level for 15 heroes
 - [Overlord](Overlord.md)
