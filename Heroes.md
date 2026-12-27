@@ -198,6 +198,7 @@ Durations and values grow too:
 
 - The −12% on enemy auto attacks **ends when she falls**. It doesn't affect counterattacks, or the [damage over time](Damage-Formula.md#damage-over-time) left by an auto attack.
 - The second strike has a fixed 360%: it doesn't grow with the skill level. Its target is drawn **at random** in the back row on every cast.
+- The −15% Attack (second strike and Pebble) only counts on the hero's **base Attack**, like an Attack percentage from gear. In practice the target deals about **3% less damage**, not 15%.
 - **Pebble**: arrives on her second Tactics, or 1 s after she falls if that comes first. Only once per fight. A Tactics cancelled by a stun doesn't count.
   - Enemy auto attacks deal 8% less damage for the rest of the fight, even after Carlie falls.
   - The enemy hero with the **highest Attack** takes 360% and loses 15% Attack for 5 s.
@@ -357,7 +358,7 @@ Awakening adds one skill to a hero. The values below are for the highest awakeni
 
 - One lightning bolt per battle, 15 s after the start (13.6 s with Super Sensing).
 - It hits the closest enemy, then bounces to another random enemy, **7 hits** in total. It never hits the same enemy twice in a row, but it can come back later.
-- Each hit deals 855.6% of Attack, +5.35% per skill level, can be critical on its own, and adds 2 stacks of Inductive Current.
+- Each hit deals 855.5% of Attack, +5.32% per skill level [⚠](Game-Text-Errors.md), can be critical on its own, and adds 2 stacks of Inductive Current.
 - The bolt keeps bouncing even if its target falls before it lands. With **a single enemy left it stops**: that enemy takes one hit, with no bounce.
 
 ### DVA: Starred Ace

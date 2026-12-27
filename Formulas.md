@@ -42,6 +42,8 @@ A = r \times \Big[ \big( A_{base}(1 + \Sigma_{\%}) + A_{flat} + (1 + b_{troop})\
 
 - Against monsters, the Attack bonus that applies **inside your own Warzone** is part of Σ%. The bonus for fights outside it isn't.
 
+- Carlie's −15% Attack, from her second strike or Pebble, goes in **Σ%**, not in Σdown.
+
 Two consequences:
 - Percentages of the same group add up. +10% and +20% give +30%, not +32%.
 - Lineup and battle buffs share one bracket. With L = 0.20, Marshall's +18% is really 1.38 ÷ 1.20 = **+15%**.

@@ -27,6 +27,8 @@ Everything here was checked in real battles. A skill's main description ignores 
 | McGregor | Indomitable Force | Attack reduced for 8 s | **6 s**. Only the taunt lasts 8 s |
 | DVA | Storm Surge | Lasts 4 s | **5 s** |
 | Kimberly | Priceless Resolve, below the highest awakening level | Up to 25 rockets | **More than 25**: 28 with 6 stacks |
+| Carlie | Second strike, Pebble Strike! | Target's Attack −15% | −15% of its **base Attack** only: about **3% less damage** |
+| Tesla | Vortex Resonance, highest level | 855.55%, +5.35% per skill level | 855.54%, **+5.32%** |
 | Schuyler | Plasma Blast | 20% chance to stun | **About 15%** (basic and improved versions) |
 | Overlord | Brutal Roar, 3 stars | Critical rate drain +1% | Enemies take **+1% critical damage** instead |
 | Overlord | Brutal Roar, 5 stars | Enemies take +1% critical damage | Base critical rate drain goes **from 2% to 4%** |
