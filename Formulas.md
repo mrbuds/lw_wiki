@@ -143,6 +143,22 @@ Relative value of one more reduction *x*, before the cap:
 
 From 60% to 70% reduction, you take 25% less damage. From 0% to 10%, only 10% less.
 
+### Auto attacks and counterattacks
+
+Auto attacks and counterattacks have one more multiplier. What the attacker deals and what the target takes **add up** in it:
+
+```math
+1 + \Sigma_{attacker} + \Sigma_{target}
+```
+
+| Side | What goes in |
+|---|---|
+| Attacker, auto attacks | McGregor's Ironclad −25%, enemy Carlie −12%, her Pebble −8% |
+| Attacker, counterattacks | Adam's Spike Armor +6% |
+| Target, both | Adam's Armor Break Counter +6%, the Overlord's Armor (a reduction) |
+
+Example: McGregor in Ironclad (−25%) hits a target under Armor Break Counter (+6%): 1 − 0.25 + 0.06 = 0.81, not 0.75 × 1.06 = 0.795. Tactics ignore this multiplier.
+
 ## 7. Type counter
 
 ```math
