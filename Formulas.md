@@ -406,3 +406,12 @@ T = 1 + f + \Sigma_{taken\,up} - \Sigma_{red}
 - With no other effect, a favoured hero deals 1.75 ÷ 1.25 = **1.40 times** the damage of another.
 - The boss's Defense is about 20, so A² ÷ (A + 2.5D) is almost equal to A.
 - Morale depends on the number of heroes. For example: ×2 with five, ×1.89 with four, ×1.48 with three.
+
+**Rampage Bosses**:
+
+- The normal formula against monsters applies, with no season resistance.
+- *f* is the same as for the Code Boss: **+75%** damage from the favoured type and **+25%** from the others, added to T.
+- The "+50%" shown in the game is the difference between the two. With the boss's own damage reduction (about 6%), a favoured hero really deals about **1.42 times** the damage of another.
+- The boss has far more soldiers than any squad, so your morale multiplier stays at **×1**.
+- The boss's hits are negligible: only damage counts.
+- Verified on Shadow Fighter (favours Tank). **Expected** for the other two bosses.

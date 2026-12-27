@@ -101,6 +101,6 @@ Who shoots whom, when nothing diverts the shot (same slot numbers on both sides)
 | Mode | Limit |
 |---|---|
 | Season monsters, rallies, Zombie Boss, Giant Sandworm | 180 s |
-| Code Boss | 90 s |
+| Code Boss, Rampage Bosses | 90 s |
 | Crystal Boss | 30 s |
 | PvP | 180 s (**expected**). Longer than 90 s: some fights last over 150 s |
