@@ -3,7 +3,7 @@
 Every formula we have, in one place. Unless marked **expected**, each one matches real battles.
 For an easier introduction, start with the [damage formula](Damage-Formula.md). For numbers, see [worked examples](Worked-Examples.md).
 
-**Notation:** Σ is a sum of bonuses written as decimals (20% = 0.20), and *r* is troops at the start ÷ squad capacity.
+**Notation:** Σ is a sum of bonuses written as decimals (20% = 0.20), and *r* is troops at the start ÷ squad capacity. In Attack and Defense, the "Warmind - One Against Ten" tactics card (value *c*) replaces *r* with 1 − (1 − *r*)(1 − *c*).
 
 - [1. Attack](#1-attack)
 - [2. Defense](#2-defense)

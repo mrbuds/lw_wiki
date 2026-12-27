@@ -39,7 +39,15 @@ A hero carrying two tiers counts each troop at its own tier's value. A few low-t
 
 Let **r** = troops sent ÷ squad capacity. Both your Attack **and** your Defense are multiplied by r *before* the damage formula. This is separate from morale, which also drops.
 
-Real example, one hero alone against the same monster:
+The **"Warmind - One Against Ten"** tactics card cancels part of this penalty. With a card of value *c* (0.10 for 10%), use this instead of r:
+
+```math
+r' = 1 - (1 - r)(1 - c)
+```
+
+With a 10% card, a squad at 50% troops fights as if it had 55%. It works against players and monsters, for Attack and Defense, but not for HP. With a full squad it does nothing.
+
+Real example without the card, one hero alone against the same monster:
 
 | Troops present | Damage dealt | Damage taken |
 |---|---|---|
