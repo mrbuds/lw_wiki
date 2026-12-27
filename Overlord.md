@@ -28,7 +28,7 @@ Each star of a skill needs a minimum Overlord rank:
   | 4★ | 10 | 1 s |
 
   Criticals of Tesla's Lightning Chain II **count twice**.
-- **Brutal Roar**: every 10 s, drains critical rate, mostly from back-row enemies, and lowers critical resistance, mostly in the front row. The effect lasts 10 s at 0★, 15 s from 1★, 20 s from 4★ and 25 s at 6★. The Overlord gains **three times** what each enemy loses.
+- **Brutal Roar**: every 10 s, drains critical rate from up to 3 **back-row** enemies (not from the front row, even when fewer than 3 are left behind it), and lowers critical resistance, mostly in the front row. The effect lasts 10 s at 0★, 15 s from 1★, 20 s from 4★ and 25 s at 6★. The Overlord gains **three times** what each enemy loses.
 - **Overlord's Armor**: reduces damage taken, especially from auto attacks. The auto-attack protection lasts 9 s and returns every 90 s. From 4★, it also protects back-row heroes chosen at random: one at 4★, two at 5★, three at 6★. The auto-attack part never reduces Tactics.
 - **Expert Overlord**: +20% critical rate.
 

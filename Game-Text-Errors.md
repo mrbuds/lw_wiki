@@ -27,15 +27,10 @@ Everything here was checked in real battles. A skill's main description ignores 
 | McGregor | Indomitable Force | Attack reduced for 8 s | **6 s**. Only the taunt lasts 8 s |
 | DVA | Storm Surge | Lasts 4 s | **5 s** |
 | Kimberly | Priceless Resolve, below the highest awakening level | Up to 25 rockets | **More than 25**: 28 with 6 stacks |
-| Carlie | Second strike, Pebble Strike! | Target's Attack −15% | −15% of its **base Attack** only: about **3% less damage** |
 | Tesla | Vortex Resonance, highest level | 855.55%, +5.35% per skill level | 855.54%, **+5.32%** |
 | Sarah | Airspace Supremacy, level 30 | 286.4% damage | **303.2%** |
 | Sarah | Airspace Supremacy | Attack bonus lasts 9 s | **10 s**, so it never drops |
 | Schuyler | Plasma Blast | 20% chance to stun | **About 15%** (basic and improved versions) |
-| Overlord | Brutal Roar, 3 stars | Critical rate drain +1% | Enemies take **+1% critical damage** instead |
-| Overlord | Brutal Roar, 5 stars | Enemies take +1% critical damage | Base critical rate drain goes **from 2% to 4%** |
-| Overlord | Brutal Roar, 6 stars | Critical rate drain +1% | Lasts **25 s instead of 20 s** |
-| Overlord | Overlord's Armor, below 4 stars | Auto-attack protection lasts 7 s | **9 s** since December 2026 (seen from 2 to 6 stars) |
 
 ## Wrong targets
 
@@ -62,5 +57,13 @@ Monica is in the Tank squads of the small season 5 zombies.
 | Tesla, Swift | At maximum stacks, new damage over time is **refused**: the old stacks are not renewed |
 | Schuyler | Plasma Blast stuns when it is **fired**, before the hit lands |
 | Marshall | Full Assault's order wins over McGregor's taunt |
+
+## Fixed by the game
+
+The December 2026 update corrected these texts. They now match what happens in battle:
+
+- **Overlord**, Brutal Roar at 3, 5 and 6 stars
+- **Overlord**, duration of Overlord's Armor below 4 stars (9 s)
+- **Carlie**, Attack reduction of Pebble Strike!: it only lowers the target's Attack bonus
 
 For the full behaviour of each hero, see [Hero mechanics](Heroes.md).
