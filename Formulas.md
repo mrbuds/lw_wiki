@@ -93,6 +93,8 @@ hit = \frac{A^2}{A + 2.5\,D} \times c \times B \times T \times C \times M \times
 | S | Season resistance | 16 |
 | K | Critical | 8 |
 
+The final damage of each hit is rounded **down** to a whole number.
+
 **Marginal value of Attack.** With p = A ÷ (A + 2.5D), the share that gets through:
 
 ```math

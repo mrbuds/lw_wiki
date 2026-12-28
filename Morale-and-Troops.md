@@ -33,7 +33,7 @@ R = your morale / enemy morale
 
 Values are per troop, before research.
 
-A hero carrying two tiers counts each troop at its own tier's value. A few low-tier troops filling a squad lower its morale.
+A hero carrying several tiers counts each troop at its own tier's value. A few low-tier troops filling a squad lower its morale.
 
 ## Incomplete squads
 
