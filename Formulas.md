@@ -169,7 +169,7 @@ Example: McGregor in Ironclad (−25%) hits a target under Armor Break Counter (
 ```math
 C = \begin{cases}
 0.80 + m - n & \text{the target counters the attacker} \\
-1 + g & \text{the attacker counters the target} \\
+(1 + g) \times (1 - r) & \text{the attacker counters the target} \\
 1 & \text{otherwise}
 \end{cases}
 ```
@@ -177,6 +177,7 @@ C = \begin{cases}
 - *m*: the attacker's bonus that softens the penalty (0.005 to 0.03 depending on the account)
 - *n*: the target's counter resistance
 - *g*: the attacker's "damage when countering" bonus
+- *r*: the target's "damage taken when countered" reduction (0.005 to 0.045 depending on the account). Seen against monsters only
 
 ## 8. Critical hits
 

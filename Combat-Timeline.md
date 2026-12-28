@@ -45,6 +45,7 @@ Who shoots whom, when nothing diverts the shot (same slot numbers on both sides)
 
 - Shields absorb damage before HP.
 - With several shields, the one closest to expiring is used first.
+- Your drone's **shield chip** only protects the heroes of its own type (Tank, Missile or Aircraft) and your Overlord.
 - Season 5 monsters have a drone with a **shield chip**. It shields the whole enemy squad, Overlord included, for 9 s at the start of the battle, then again every 90 s.
 
 | Shield per enemy hero | Little zombie, from level | Doom Elite, from level |
