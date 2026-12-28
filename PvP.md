@@ -40,7 +40,7 @@ In both formats, the game saves your formation but **not your gear**. Moving gea
 
 - One Desert Storm building gives your heroes **+15%** base Attack and Defense. Another gives enemy heroes **-15%**. These percentages add up with your other base Attack and Defense bonuses, so each one changes damage by only about 3%.
 - If the same side holds both buildings, its squads hit harder and take less. If each side holds one, your heroes can get both effects, and they cancel out.
-- A squad defending a building can get **+1% to +5% damage**, in Desert Storm and in Winter Storm. It adds up with the other damage bonuses. It doesn't come from the building: it is the Warlord skill that raises the damage of a whole rally, and it also counts for a building's defenders. Attacking the building alone doesn't give it. **Expected:** as in a rally, one defender who has it is enough for every squad in the building, and it doesn't stack.
+- A squad defending a building can get **+1% to +5% damage**, in Desert Storm and in Winter Storm. It adds up with the other damage bonuses. It doesn't come from the building: it is **Team Strike**, the Warlord skill that raises the damage of a whole rally, and it also counts for a building's defenders. Attacking the building alone doesn't give it. **Expected:** as in a rally, one defender who has it is enough for every squad in the building, and it doesn't stack.
 
 ## Attacking or reinforcing a base
 
@@ -86,7 +86,7 @@ Most of these skills have five ranks. Values are for rank 1 to rank 5.
 | Holding the base | 1% to 5%: Attack, Defense, HP | Defending your own base |
 | Striking a base (I and II) | 1% to 5% each: Attack, Defense, HP | Attacking a base |
 | Garrison boost | 1% to 5%: Attack, Defense, HP | Reinforcing an ally's base, defending the throne |
-| Rally damage | 1% to 5% damage | Rallies, defending a Desert Storm or Winter Storm building |
+| Team Strike (rally damage) | 1% to 5% damage | Rallies, defending a Desert Storm or Winter Storm building |
 | Inside / outside your Warzone | 1% to 5% Attack | Base attacks, the throne and fights on the map, one or the other |
 | Battlefield warrior (I and II) | 1% to 5% Attack, 1% to 5% damage | Desert Storm and Winter Storm |
 | Arena expert | 1% to 5% Attack | Arena only |
