@@ -32,6 +32,8 @@ A squad that loses can still be useful: every troop it kills weakens the winner 
 - Squads are chained, so the winner continues with its survivors.
 - Surviving troops matter as much as the win itself.
 
+The morale bonus from tactics cards doesn't count in the Arena, for either side.
+
 In both formats, the game saves your formation but **not your gear**. Moving gear to another hero also changes your arena defense.
 
 ## Desert Storm and Winter Storm
@@ -43,10 +45,23 @@ In both formats, the game saves your formation but **not your gear**. Moving gea
 ## Attacking or reinforcing a base
 
 - The base owner's squads use the "hero Attack and Defense when defending the city" bonuses. An **ally reinforcing the base doesn't**: they use a separate garrison bonus, the same one as when defending a Desert Storm or Winter Storm building.
-- **War Fever** counts for both sides in ordinary base attacks: +5% base Attack, and +6% in the sum of damage bonuses.
+- **War Fever** counts for both sides in ordinary base attacks and in [fights on the map](#fighting-on-the-map-away-from-a-base): +5% base Attack, and +6% in the sum of damage bonuses.
 - Each player also uses one of two Warlord Attack bonuses, depending on **where their own base stands**: the "inside your Warzone" bonus if it is in their home Warzone, the "outside your Warzone" bonus if it has moved to another one. They never add up. In a cross-server fight, the two sides can use different ones.
+- **War Flags** count for both sides: each one adds +2% base Attack and +3% base Defense.
 - The Warlord garrison bonus (up to **+5%** Attack, Defense and HP for the squads reinforcing an ally's base) isn't always active. **Unknown:** what turns it off. **Expected:** it needs more than one squad in the garrison.
 - Rally members also get their rally Attack and Defense bonus. It does nothing in a solo attack.
+
+## Fighting on the map, away from a base
+
+- Same War Fever, War Flag and Warzone Attack bonuses as in a base attack.
+- The "striking a base", "defending the city" and garrison bonuses **don't count**. Neither does the Arena bonus.
+- Each side still uses its own "attacking" or "defending" hero Attack and Defense.
+
+## Defending the throne
+
+- The defender counts as a **garrison**: "attacking" bonuses for one side, "defending" and garrison bonuses for the other, as when reinforcing an ally's base.
+- War Fever, War Flags and the inside / outside your Warzone bonus count, as in a base attack.
+- The "striking a base" and "defending the city" bonuses don't.
 
 ## Trucks
 
@@ -70,8 +85,8 @@ Most of these skills have five ranks. Values are for rank 1 to rank 5.
 | Less critical damage taken | 2% to 10% | Everywhere |
 | Holding the base | 1% to 5%: Attack, Defense, HP | Defending your own base |
 | Striking a base (I and II) | 1% to 5% each: Attack, Defense, HP | Attacking a base |
-| Garrison boost | 1% to 5%: Attack, Defense, HP | Reinforcing an ally's base |
-| Inside / outside your Warzone | 1% to 5% Attack | Base attacks, one or the other |
+| Garrison boost | 1% to 5%: Attack, Defense, HP | Reinforcing an ally's base, defending the throne |
+| Inside / outside your Warzone | 1% to 5% Attack | Base attacks, the throne and fights on the map, one or the other |
 | Battlefield warrior (I and II) | 1% to 5% Attack, 1% to 5% damage | Desert Storm and Winter Storm |
 | Arena expert | 1% to 5% Attack | Arena only |
 | Train protection | 1% to 5% | Defending a truck or a train |
